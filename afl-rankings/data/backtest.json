@@ -1,0 +1,17 @@
+{
+ "forecast": {
+  "correlation": 0.717,
+  "mean_rank_error": 3.25,
+  "team_seasons": 72
+ },
+ "baseline_last_years_margin": {
+  "correlation": 0.696,
+  "mean_rank_error": 3.86,
+  "team_seasons": 72
+ },
+ "same_year": {
+  "correlation": 0.858,
+  "mean_rank_error": 2.71,
+  "team_seasons": 90
+ }
+}

@@ -1,0 +1,793 @@
+overall_rank,position,position_rank,name,team,club_2026,games,value,quality,afl_rating,supercoach,coaches_votes,disposals,goals,status,best23
+1,Midfielder,1,Marcus Bontempelli,Western Bulldogs,Western Bulldogs,24,9.21,16.94,18.83,118.71,112.0,26.58,1.29,2026,Midfielder
+2,Midfielder,2,Isaac Heeney,Sydney,Sydney,20,8.47,16.21,18.73,117.45,84.0,26.9,1.6,2026,Midfielder
+3,Midfielder,3,Nick Daicos,Collingwood,Collingwood,23,8.29,16.03,18.07,119.78,147.0,34.65,1.13,2026,Midfielder
+4,Midfielder,4,Ed Richards,Western Bulldogs,Western Bulldogs,24,8.06,15.8,17.6,109.83,69.0,26.0,0.92,2026,Midfielder
+5,Midfielder,5,Zak Butters,Western Bulldogs,Port Adelaide,17,7.93,15.66,17.97,121.0,68.0,29.76,0.29,2026,Midfielder
+6,Ruck,1,Max Gawn,Melbourne,Melbourne,24,7.67,16.19,17.84,127.67,99.0,21.54,0.54,2026,Ruck
+7,Gen. Forward,1,Nick Watson,Hawthorn,Hawthorn,23,7.25,12.83,15.55,85.78,54.0,13.65,2.74,2026,Gen. Forward
+8,Midfielder,6,Nasiah Wanganeen-Milera,St Kilda,St Kilda,17,7.23,14.97,17.39,111.65,68.0,29.12,1.12,2026,Midfielder
+9,Midfielder,7,Chad Warner,Sydney,Sydney,22,6.89,14.62,17.33,99.14,56.0,23.36,1.54,2026,Midfielder
+10,Ruck,2,Luke Jackson,Fremantle,Fremantle,27,6.72,15.25,16.33,120.52,96.0,18.44,1.07,2026,Ruck
+11,Gen. Defender,1,Nick Blakey,North Melbourne,Sydney,22,6.57,12.67,14.71,98.59,33.0,25.64,0.23,2026,Gen. Defender
+12,Midfielder,8,Bailey Smith,Geelong,Geelong,24,6.54,14.27,14.88,120.33,88.0,32.25,0.46,2026,Midfielder
+13,Mid-Forward,1,Christian Petracca,Gold Coast,Gold Coast,20,6.27,12.93,14.86,92.25,38.0,23.2,1.1,2026,Gen. Forward
+14,Gen. Forward,2,Shaun Mannagh,Geelong,Geelong,25,6.14,11.72,13.24,80.72,65.0,17.52,1.52,2026,Gen. Forward
+15,Mid-Forward,2,Zac Bailey,Brisbane,Brisbane,26,6.03,12.69,13.95,98.42,69.0,21.54,1.35,2026,Midfielder
+16,Mid-Forward,3,Max Hall,St Kilda,St Kilda,23,5.97,12.62,14.04,100.44,49.0,23.22,1.13,2026,Midfielder
+17,Midfielder,9,Jordan Dawson,Adelaide,Adelaide,22,5.96,13.69,14.84,109.64,80.0,26.54,1.0,2026,Midfielder
+18,Ruck,3,Brodie Grundy,Sydney,Sydney,23,5.89,14.42,15.48,115.87,79.0,19.74,0.39,2026,Ruck
+19,Midfielder,10,Izak Rankine,Adelaide,Adelaide,22,5.84,13.58,15.1,105.32,73.0,24.36,1.14,2026,Midfielder
+20,Midfielder,11,Luke Davies-Uniacke,North Melbourne,North Melbourne,23,5.77,13.5,14.81,106.04,56.0,24.7,0.3,2026,Midfielder
+21,Midfielder,12,Max Holmes,Geelong,Geelong,20,5.75,13.48,14.22,109.85,65.0,27.95,0.25,2026,Midfielder
+22,Midfielder,13,Caleb Serong,Fremantle,Fremantle,24,5.71,13.45,14.39,100.25,77.0,24.5,0.46,2026,Midfielder
+23,Gen. Forward,3,Kade Chandler,Melbourne,Melbourne,23,5.63,11.21,13.0,78.83,36.0,15.48,0.96,2026,Gen. Forward
+24,Gen. Defender,2,Lachie Ash,Greater Western Sydney,Greater Western Sydney,23,5.63,11.73,12.95,103.44,41.0,28.7,0.04,2026,Gen. Defender
+25,Midfielder,14,Lachie Neale,Collingwood,Brisbane,27,5.61,13.34,14.17,106.3,73.0,28.7,0.18,2026,Midfielder
+26,Gen. Defender,3,Jack Sinclair,St Kilda,St Kilda,15,5.58,11.67,12.97,105.93,24.0,27.13,0.13,2026,Gen. Defender
+27,Gen. Defender,4,Bailey Dale,Western Bulldogs,Western Bulldogs,20,5.53,11.62,12.9,99.4,28.0,26.35,0.1,2026,Gen. Defender
+28,Midfielder,15,Kysaiah Pickett,Melbourne,Melbourne,24,5.48,13.21,14.86,96.42,73.0,22.58,1.17,2026,Midfielder
+29,Mid-Forward,4,Touk Miller,Gold Coast,Gold Coast,23,5.47,12.12,12.4,95.87,33.0,24.96,0.52,2026,Midfielder
+30,Midfielder,16,Jai Newcombe,Hawthorn,Hawthorn,25,5.38,13.11,14.44,100.64,74.0,25.52,0.32,2026,Midfielder
+31,Midfielder,17,Matt Rowell,Gold Coast,Gold Coast,18,5.34,13.08,13.62,104.0,49.0,26.17,0.17,2026,Midfielder
+32,Ruck,4,Tristan Xerri,North Melbourne,North Melbourne,19,5.29,13.82,14.28,111.05,37.0,17.74,0.42,2026,Ruck
+33,Midfielder,18,Noah Anderson,Gold Coast,Gold Coast,22,5.15,12.89,13.0,105.23,40.0,27.64,0.32,2026,Midfielder
+34,Midfielder,19,Errol Gulden,Sydney,Sydney,13,5.02,12.75,13.82,119.08,63.0,32.0,0.31,2026,Midfielder
+35,Midfielder,20,Tim Taranto,Richmond,Richmond,21,5.01,12.74,13.9,104.43,41.0,24.76,0.71,2026,Midfielder
+36,Midfielder,21,Finn Callaghan,Greater Western Sydney,Greater Western Sydney,19,4.93,12.67,13.45,98.74,42.0,28.05,0.42,2026,Midfielder
+37,Midfielder,22,Harry Sheezel,North Melbourne,North Melbourne,22,4.93,12.67,13.18,120.82,55.0,30.41,0.55,2026,Midfielder
+38,Key Forward,1,Josh Treacy,Fremantle,Fremantle,27,4.92,10.08,10.8,89.18,39.0,12.26,2.11,2026,Key Forward
+39,Midfielder,23,Zach Merrett,Hawthorn,Essendon,23,4.85,12.58,12.78,108.3,25.0,27.35,0.44,2026,Midfielder
+40,Gen. Defender,5,Jake Bowey,Melbourne,Melbourne,16,4.8,10.89,12.68,102.38,10.0,24.94,0.12,2026,Gen. Defender
+41,Midfielder,24,Clayton Oliver,Greater Western Sydney,Greater Western Sydney,23,4.74,12.48,13.62,103.26,52.0,30.22,0.17,2026,Midfielder
+42,Midfielder,25,Will Ashcroft,Brisbane,Brisbane,27,4.72,12.46,12.69,107.59,118.5,28.56,0.63,2026,Midfielder
+43,Midfielder,26,Shai Bolton,Fremantle,Fremantle,26,4.62,12.36,13.87,95.19,72.5,22.81,0.96,2026,Midfielder
+44,Gen. Defender,6,Dayne Zorko,Brisbane,Brisbane,17,4.6,10.69,11.77,98.53,7.5,25.0,0.24,2026,Gen. Defender
+45,Ruck,5,Toby Nankervis,Richmond,Richmond,12,4.58,13.11,15.46,104.92,0.0,17.08,0.25,2026,Ruck
+46,Gen. Defender,7,Bodhi Uwland,Gold Coast,Gold Coast,23,4.57,10.67,12.2,99.0,33.0,23.09,0.04,2026,Gen. Defender
+47,Key Forward,2,Riley Thilthorpe,Adelaide,Adelaide,22,4.5,9.66,10.23,78.14,16.0,13.09,1.68,2026,Key Forward
+48,Midfielder,27,Patrick Cripps,Carlton,Carlton,25,4.48,12.22,13.04,97.24,81.0,26.24,0.64,2026,Midfielder
+49,Gen. Forward,4,Murphy Reid,Fremantle,Fremantle,25,4.47,10.05,10.51,85.8,51.0,23.2,0.52,2026,Gen. Forward
+50,Midfielder,28,Sam Walsh,Carlton,Carlton,25,4.46,12.2,12.84,101.96,61.0,29.08,0.32,2026,Midfielder
+51,Key Forward,3,Jake Stringer,St Kilda,Greater Western Sydney,23,4.43,9.59,11.88,69.48,33.0,11.83,2.09,2026,Key Forward
+52,Midfielder,29,Andrew Brayshaw,Fremantle,Fremantle,27,4.4,12.14,12.22,98.48,50.0,24.67,0.3,2026,Midfielder
+53,Gen. Forward,5,Ben Keays,Adelaide,Adelaide,25,4.34,9.92,11.07,69.44,2.0,14.4,1.36,2026,Gen. Forward
+54,Gen. Forward,6,Dylan Moore,Hawthorn,Hawthorn,24,4.26,9.84,10.26,75.83,12.0,18.33,1.0,2026,Gen. Forward
+55,Gen. Defender,8,Lachie Whitfield,Carlton,Greater Western Sydney,21,4.26,10.36,10.99,103.0,24.0,28.1,0.05,2026,Gen. Defender
+56,Gen. Forward,7,Cam Rayner,Brisbane,Brisbane,27,4.26,9.84,10.64,72.37,8.0,15.82,1.0,2026,Gen. Forward
+57,Gen. Forward,8,Connor Macdonald,Hawthorn,Hawthorn,25,4.26,9.84,10.53,84.2,39.0,20.72,0.64,2026,Gen. Forward
+58,Midfielder,30,Jason Horne-Francis,Port Adelaide,Port Adelaide,21,4.22,11.95,12.94,101.0,75.0,23.29,1.29,2026,Midfielder
+59,Gen. Forward,9,Beau McCreery,Collingwood,Collingwood,23,4.15,9.73,11.36,66.52,11.0,14.44,0.56,2026,Gen. Forward
+60,Gen. Forward,10,Charlie Cameron,Brisbane,Brisbane,27,4.13,9.71,11.16,72.04,22.0,11.82,2.26,2026,Gen. Forward
+61,Key Defender,1,Harris Andrews,Brisbane,Brisbane,24,4.02,10.7,11.95,84.08,25.0,13.92,0.0,2026,Key Defender
+62,Key Forward,4,Charlie Curnow,Sydney,Sydney,24,4.02,9.18,10.77,73.71,44.0,11.42,3.12,2026,Key Forward
+63,Mid-Forward,5,Brent Daniels,Greater Western Sydney,Greater Western Sydney,10,4.01,10.67,14.32,78.7,12.0,17.8,1.1,2026,Midfielder
+64,Gen. Forward,11,Bayley Fritsch,Melbourne,Melbourne,22,3.98,9.56,10.8,73.0,21.0,12.77,1.64,2026,Gen. Forward
+65,Gen. Defender,9,Oliver Florent,Carlton,Carlton,25,3.96,10.06,11.7,89.84,27.0,22.56,0.08,2026,Gen. Defender
+66,Midfielder,31,George Hewett,Carlton,Carlton,21,3.96,11.69,11.82,99.76,39.0,23.62,0.62,2026,Midfielder
+67,Gen. Defender,10,Wayne Milera,Adelaide,Adelaide,20,3.93,10.02,11.2,99.0,59.0,25.05,0.15,2026,Gen. Defender
+68,Gen. Defender,11,Josh Daicos,Collingwood,Collingwood,24,3.91,10.0,10.53,95.5,31.0,27.12,0.04,2026,Gen. Defender
+69,Key Defender,2,Callum Wilkie,St Kilda,St Kilda,23,3.9,10.59,11.13,99.17,44.0,22.26,0.0,2026,Key Defender
+70,Gen. Forward,12,Josh Rachele,Adelaide,Adelaide,25,3.86,9.44,10.11,73.16,26.0,15.64,1.68,2026,Gen. Forward
+71,Gen. Defender,12,Connor Idun,Greater Western Sydney,Greater Western Sydney,23,3.82,9.91,10.95,93.04,15.0,20.83,0.0,2026,Gen. Defender
+72,Midfielder,32,Jack Steele,Melbourne,Melbourne,24,3.81,11.54,12.52,94.29,22.0,23.5,0.17,2026,Midfielder
+73,Key Forward,5,Jeremy Cameron,Geelong,Geelong,19,3.79,8.95,9.77,71.84,15.0,14.32,2.16,2026,Key Forward
+74,Gen. Forward,13,Patrick Dangerfield,Geelong,Geelong,19,3.78,9.36,10.08,69.84,25.0,14.95,1.58,2026,Gen. Forward
+75,Gen. Defender,13,Bradley Hill,St Kilda,St Kilda,23,3.77,9.86,10.75,98.74,29.0,27.39,0.39,2026,Gen. Defender
+76,Key Forward,6,Daniel McStay,Collingwood,Collingwood,24,3.75,8.91,10.83,69.38,20.0,10.08,1.96,2026,Key Forward
+77,Key Forward,7,Jack Gunston,Hawthorn,Hawthorn,19,3.74,8.9,9.65,77.58,42.0,10.47,3.47,2026,Key Forward
+78,Gen. Forward,14,Jake Lloyd,Sydney,Sydney,25,3.74,9.32,10.2,74.8,1.0,17.48,0.72,2026,Gen. Forward
+79,Key Forward,8,Logan McDonald,Sydney,Sydney,23,3.73,8.89,10.46,69.96,9.0,10.91,2.22,2026,Key Forward
+80,Gen. Defender,14,Darcy Wilmot,Brisbane,Brisbane,27,3.71,9.8,10.49,86.37,18.0,20.74,0.04,2026,Gen. Defender
+81,Midfielder,33,Josh Ward,Hawthorn,Hawthorn,25,3.7,11.43,12.56,87.6,24.0,22.48,0.24,2026,Midfielder
+82,Gen. Defender,15,Jordan Clark,Fremantle,Fremantle,27,3.7,9.79,10.17,91.82,12.0,22.41,0.07,2026,Gen. Defender
+83,Gen. Defender,16,John Noble,Gold Coast,Gold Coast,23,3.65,9.74,10.15,100.91,31.0,26.3,0.3,2026,Gen. Defender
+84,Midfielder,34,Hugo Garcia,St Kilda,St Kilda,23,3.65,11.38,13.03,92.87,32.0,23.56,0.48,2026,Midfielder
+85,Gen. Forward,15,Paul Curtis,North Melbourne,North Melbourne,20,3.64,9.22,9.76,72.65,16.0,12.4,1.9,2026,Gen. Forward
+86,Gen. Forward,16,Francis Evans,Carlton,Carlton,23,3.64,9.21,9.85,73.96,18.0,13.56,1.04,2026,Gen. Forward
+87,Gen. Defender,17,Tom McCarthy,West Coast,West Coast,22,3.63,9.73,10.46,91.5,6.0,22.54,0.04,2026,Gen. Defender
+88,Gen. Forward,17,Tom Papley,Sydney,Sydney,20,3.57,9.15,10.2,75.65,22.0,15.05,1.65,2026,Gen. Forward
+89,Gen. Defender,18,Josh Worrell,Adelaide,Adelaide,24,3.55,9.64,10.44,94.0,20.0,21.58,0.0,2026,Gen. Defender
+90,Gen. Defender,19,Luke Parker,North Melbourne,North Melbourne,23,3.53,9.62,9.67,100.56,21.0,25.3,0.13,2026,Gen. Defender
+91,Key Forward,9,Logan Morris,Brisbane,Brisbane,26,3.53,8.68,9.76,75.81,30.0,11.46,2.77,2026,Key Forward
+92,Key Forward,10,Shannon Neale,Geelong,Geelong,25,3.52,8.67,9.66,76.72,18.0,10.44,2.08,2026,Key Forward
+93,Gen. Defender,20,Callum Mills,Sydney,Sydney,23,3.51,9.6,10.0,94.3,13.0,23.13,0.0,2026,Gen. Defender
+94,Mid-Forward,6,Toby Greene,Geelong,Greater Western Sydney,21,3.5,10.16,10.82,81.52,43.0,20.52,1.62,2026,Midfielder
+95,Gen. Defender,21,Tom Stewart,Geelong,Geelong,23,3.49,9.58,10.39,92.22,25.0,20.7,0.09,2026,Gen. Defender
+96,Midfielder,35,Jack Ross,Richmond,Richmond,19,3.44,11.17,12.42,95.95,13.0,23.21,0.32,2026,Midfielder
+97,Gen. Forward,18,Joe Richards,Port Adelaide,Port Adelaide,20,3.42,9.0,9.34,83.1,13.0,18.5,0.45,2026,Gen. Forward
+98,Midfielder,36,Josh Dunkley,Brisbane,Brisbane,27,3.42,11.16,11.2,94.15,27.0,21.26,0.15,2026,Midfielder
+99,Gen. Defender,22,Jarman Impey,Hawthorn,Hawthorn,23,3.42,9.51,10.74,84.26,58.0,22.48,0.22,2026,Gen. Defender
+100,Gen. Forward,19,Alex Neal-Bullen,Adelaide,Adelaide,23,3.41,8.99,9.3,72.7,8.0,16.87,0.56,2026,Gen. Forward
+101,Key Defender,3,James Sicily,Hawthorn,Hawthorn,24,3.39,10.07,10.83,92.96,22.0,21.12,0.08,2026,Key Defender
+102,Gen. Forward,20,Gryan Miers,Geelong,Geelong,17,3.38,8.96,8.3,78.35,14.0,20.18,0.35,2026,Gen. Forward
+103,Mid-Forward,7,Joel Freijah,Western Bulldogs,Western Bulldogs,25,3.37,10.03,10.44,79.44,8.0,19.4,0.48,2026,Gen. Forward
+104,Gen. Forward,21,Seth Campbell,Richmond,Richmond,23,3.37,8.95,9.64,68.04,11.0,15.61,0.78,2026,Gen. Forward
+105,Midfielder,37,Tom Sparrow,Melbourne,Melbourne,24,3.35,11.08,12.86,87.5,47.0,21.79,0.5,2026,Midfielder
+106,Midfielder,38,Will Day,Hawthorn,Hawthorn,13,3.33,11.06,11.58,84.23,22.0,20.62,0.69,2026,Midfielder
+107,Ruck,6,Tim English,Western Bulldogs,Western Bulldogs,17,3.29,11.82,12.49,99.53,10.0,14.76,0.35,2026,Ruck
+108,Gen. Forward,22,Kai Lohmann,Brisbane,Brisbane,27,3.27,8.85,9.96,70.26,28.0,12.74,2.04,2026,Gen. Forward
+109,Gen. Defender,23,Lawson Humphries,Geelong,Geelong,24,3.27,9.36,10.58,83.12,14.0,20.29,0.21,2026,Gen. Defender
+110,Gen. Forward,23,Bailey Humphrey,Gold Coast,Gold Coast,20,3.24,8.82,9.09,68.7,10.0,13.6,1.1,2026,Gen. Forward
+111,Gen. Defender,24,Caleb Daniel,North Melbourne,North Melbourne,23,3.24,9.33,9.86,93.87,29.0,25.3,0.0,2026,Gen. Defender
+112,Ruck,7,Rowan Marshall,Geelong,St Kilda,21,3.23,11.75,12.68,90.43,29.0,17.52,0.67,2026,Ruck
+113,Key Forward,11,Aaron Naughton,Western Bulldogs,Western Bulldogs,24,3.22,8.38,9.08,71.54,16.0,11.5,2.12,2026,Key Forward
+114,Mid-Forward,8,Jordan De Goey,Collingwood,Collingwood,22,3.22,9.88,10.83,85.04,41.0,21.41,0.96,2026,Midfielder
+115,Mid-Forward,9,Darcy Wilson,St Kilda,St Kilda,22,3.18,9.84,10.97,83.86,13.0,21.91,0.73,2026,Gen. Forward
+116,Gen. Forward,24,Lachie Schultz,Collingwood,Collingwood,22,3.17,8.75,9.07,75.36,4.0,14.14,1.09,2026,Gen. Forward
+117,Midfielder,39,Oliver Dempsey,Geelong,Geelong,25,3.13,10.87,11.67,86.68,29.0,19.84,1.2,2026,Midfielder
+118,Mid-Forward,10,James Rowbottom,Sydney,Sydney,23,3.13,9.78,10.81,72.56,7.0,15.39,0.39,2026,Midfielder
+119,Midfielder,40,Sam Durham,Essendon,Essendon,20,3.11,10.85,11.48,83.95,26.0,20.1,0.45,2026,Midfielder
+120,Gen. Forward,25,Braeden Campbell,Sydney,Sydney,8,3.1,8.68,11.64,72.75,4.0,17.0,0.62,2026,Gen. Forward
+121,Gen. Defender,25,Blake Hardwick,Hawthorn,Hawthorn,25,3.08,9.17,10.14,80.96,22.0,17.44,0.36,2026,Gen. Defender
+122,Key Forward,12,Sam Darcy,Western Bulldogs,Western Bulldogs,6,3.04,8.2,7.58,73.33,3.0,11.5,2.0,2026,Key Forward
+123,Gen. Forward,26,Jack Ginnivan,Hawthorn,Hawthorn,24,3.01,8.59,8.27,78.29,20.0,18.75,0.83,2026,Gen. Forward
+124,Ruck,8,Jordon Sweet,Port Adelaide,Port Adelaide,22,3.0,11.52,12.33,100.0,17.0,12.73,0.5,2026,Ruck
+125,Gen. Forward,27,Phoenix Gothard,Greater Western Sydney,Greater Western Sydney,16,2.99,8.57,9.68,66.69,6.0,14.31,1.12,2026,Gen. Forward
+126,Midfielder,41,Harley Reid,West Coast,West Coast,23,2.98,10.71,11.74,91.0,60.0,24.61,0.65,2026,Midfielder
+127,Ruck,9,Darcy Cameron,Collingwood,Collingwood,23,2.95,11.47,11.62,94.56,31.0,17.74,0.13,2026,Ruck
+128,Midfielder,42,Jack Crisp,Collingwood,Collingwood,24,2.93,10.67,11.27,83.21,10.0,20.42,0.25,2026,Midfielder
+129,Gen. Forward,28,Milan Murdock,West Coast,West Coast,20,2.9,8.48,8.86,73.55,8.0,16.3,0.95,2026,Gen. Forward
+130,Gen. Defender,26,Wil Powell,Gold Coast,Gold Coast,20,2.9,8.99,10.18,78.3,2.0,17.3,0.25,2026,Gen. Defender
+131,Midfielder,43,Jagga Smith,Carlton,Carlton,25,2.86,10.6,11.18,88.36,59.0,24.88,0.4,2026,Midfielder
+132,Gen. Defender,27,Andrew McGrath,Essendon,Essendon,20,2.86,8.96,9.87,80.05,0.0,19.2,0.1,2026,Gen. Defender
+133,Ruck,10,Marc Pittonet,Carlton,Carlton,22,2.86,11.38,12.32,82.41,8.0,12.73,0.46,2026,Ruck
+134,Key Defender,4,Mac Andrew,Gold Coast,Gold Coast,23,2.85,9.53,10.44,85.96,19.0,17.65,0.09,2026,Key Defender
+135,Midfielder,44,Matthew Kennedy,Western Bulldogs,Western Bulldogs,24,2.82,10.55,10.73,86.46,15.0,23.08,0.46,2026,Midfielder
+136,Midfielder,45,George Wardlaw,North Melbourne,North Melbourne,16,2.79,10.52,12.06,83.25,5.0,17.0,0.38,2026,Midfielder
+137,Gen. Defender,28,Dan Houston,Collingwood,Collingwood,24,2.79,8.88,9.56,83.75,19.0,21.17,0.25,2026,Gen. Defender
+138,Gen. Defender,29,Trent Rivers,West Coast,Melbourne,17,2.77,8.86,9.74,78.88,0.0,20.18,0.18,2026,Gen. Defender
+139,Midfielder,46,Justin McInerney,Sydney,Sydney,14,2.76,10.5,11.89,86.29,28.0,22.71,1.07,2026,Midfielder
+140,Midfielder,47,Hayden Young,Fremantle,Fremantle,18,2.75,10.49,11.57,83.44,18.5,19.28,0.67,2026,Midfielder
+141,Key Forward,13,Harry McKay,Carlton,Carlton,23,2.74,7.9,8.12,72.39,9.0,13.09,1.52,2026,Key Forward
+142,Midfielder,48,Willem Drew,Port Adelaide,Port Adelaide,22,2.73,10.47,11.45,82.96,0.0,18.86,0.09,2026,Midfielder
+143,Key Defender,5,Jeremy Howe,Collingwood,Collingwood,18,2.71,9.39,10.78,80.5,11.0,16.5,0.06,2026,Key Defender
+144,Gen. Defender,30,Mason Redman,Essendon,Essendon,16,2.69,8.78,9.48,79.81,0.0,17.88,0.19,2026,Gen. Defender
+145,Key Forward,14,Cooper Trembath,North Melbourne,North Melbourne,23,2.66,7.82,8.58,63.65,13.0,9.96,1.39,2026,Key Forward
+146,Ruck,11,Lachlan McAndrew,Adelaide,Adelaide,24,2.63,11.16,11.79,88.62,25.0,11.58,0.29,2026,Ruck
+147,Gen. Defender,31,Harry Himmelberg,Greater Western Sydney,Greater Western Sydney,23,2.62,8.72,9.6,73.91,1.0,16.91,0.09,2026,Gen. Defender
+148,Midfielder,49,Scott Pendlebury,Gold Coast,Collingwood,17,2.62,10.36,11.33,83.82,15.0,22.47,0.29,2026,Midfielder
+149,Gen. Defender,32,Brayden Maynard,Collingwood,Collingwood,17,2.61,8.7,9.56,80.47,5.0,18.0,0.06,2026,Gen. Defender
+150,Midfielder,50,Sam Berry,Adelaide,Adelaide,24,2.59,10.32,10.72,95.83,37.0,22.58,0.08,2026,Midfielder
+151,Key Forward,15,Jacob van Rooyen,Melbourne,Melbourne,22,2.59,7.74,8.81,70.0,38.0,11.91,1.91,2026,Key Forward
+152,Gen. Defender,33,Riley Bice,Sydney,Sydney,20,2.57,8.67,10.15,78.5,5.0,20.4,0.15,2026,Gen. Defender
+153,Key Defender,6,Sam Collins,Gold Coast,Gold Coast,21,2.57,9.25,9.97,74.81,25.0,13.9,0.0,2026,Key Defender
+154,Gen. Forward,29,Will Hayward,Carlton,Carlton,21,2.56,8.13,8.33,70.71,5.0,16.33,1.14,2026,Gen. Forward
+155,Gen. Forward,30,Rhylee West,Western Bulldogs,Western Bulldogs,24,2.54,8.12,8.05,65.12,0.0,14.04,0.75,2026,Gen. Forward
+156,Gen. Forward,31,Conor McKenna,Brisbane,Brisbane,21,2.53,8.11,10.19,58.81,9.0,12.19,1.19,2026,Gen. Forward
+157,Gen. Defender,34,Archie Roberts,Essendon,Essendon,21,2.51,8.6,8.65,97.81,15.0,28.1,0.1,2026,Gen. Defender
+158,Midfielder,51,Tom Atkins,Geelong,Geelong,25,2.5,10.23,10.46,79.48,9.0,18.08,0.16,2026,Midfielder
+159,Gen. Forward,32,Jamie Elliott,Collingwood,Collingwood,11,2.49,8.07,8.72,60.54,4.0,11.82,1.54,2026,Gen. Forward
+160,Key Forward,16,Aaron Cadman,Greater Western Sydney,Greater Western Sydney,18,2.48,7.64,8.97,67.89,4.0,10.61,1.83,2026,Key Forward
+161,Gen. Forward,33,Colby McKercher,North Melbourne,North Melbourne,23,2.48,8.06,7.44,79.56,14.0,21.7,0.26,2026,Gen. Forward
+162,Midfielder,52,Tim Kelly,West Coast,West Coast,21,2.48,10.22,10.93,91.38,18.0,24.0,0.1,2026,Midfielder
+163,Key Forward,17,Darcy Fogarty,Adelaide,Adelaide,16,2.47,7.63,9.24,71.12,16.0,11.56,2.12,2026,Key Forward
+164,Gen. Defender,35,Bailey Williams,Western Bulldogs,Western Bulldogs,19,2.46,8.56,8.98,81.37,19.0,20.16,0.37,2026,Gen. Defender
+165,Key Forward,18,Mitch Owens,St Kilda,St Kilda,20,2.45,7.61,8.44,70.6,7.0,13.15,1.45,2026,Key Forward
+166,Key Forward,19,Jack Darling,North Melbourne,North Melbourne,22,2.44,7.6,8.48,66.32,11.0,10.5,1.64,2026,Key Forward
+167,Key Forward,20,Mitch Lewis,Hawthorn,Hawthorn,24,2.44,7.59,8.59,69.92,10.0,12.25,1.62,2026,Key Forward
+168,Gen. Defender,36,Joel Jeffrey,Gold Coast,Gold Coast,22,2.4,8.5,9.08,76.23,0.0,17.27,0.32,2026,Gen. Defender
+169,Gen. Forward,34,Ben Ainsworth,Carlton,Carlton,25,2.4,7.98,8.32,70.56,14.0,17.72,1.2,2026,Gen. Forward
+170,Key Defender,7,Aliir Aliir,Port Adelaide,Port Adelaide,22,2.36,9.05,9.68,80.73,25.0,15.23,0.04,2026,Key Defender
+171,Mid-Forward,11,Patrick Lipinski,Collingwood,Collingwood,20,2.36,9.02,9.62,76.75,3.0,20.4,0.5,2026,Midfielder
+172,Key Defender,8,Tom McCartin,Sydney,Sydney,22,2.36,9.04,9.86,79.86,28.0,18.36,0.0,2026,Key Defender
+173,Gen. Defender,37,Daniel Rioli,Gold Coast,Gold Coast,20,2.35,8.44,8.89,80.4,9.0,19.9,0.1,2026,Key Forward
+174,Key Defender,9,Ryan Lester,Brisbane,Brisbane,23,2.35,9.03,10.14,74.26,15.0,15.78,0.04,2026,Key Defender
+175,Gen. Forward,35,Oliver Henry,Geelong,Geelong,24,2.34,7.92,8.87,65.08,12.0,11.42,2.0,2026,Gen. Forward
+176,Midfielder,53,Jy Simpkin,North Melbourne,North Melbourne,23,2.34,10.08,10.45,83.3,23.0,22.04,0.56,2026,Midfielder
+177,Key Defender,10,Josh Battle,Hawthorn,Hawthorn,23,2.34,9.02,9.49,83.0,21.0,19.78,0.09,2026,Key Defender
+178,Gen. Forward,36,Harry Sharp,Melbourne,Melbourne,24,2.33,7.91,9.5,62.33,6.0,12.83,1.08,2026,Gen. Forward
+179,Gen. Defender,38,Adam Cerra,Carlton,Carlton,22,2.28,8.37,8.14,80.36,2.0,20.54,0.18,2026,Gen. Defender
+180,Key Forward,21,Harrison Petty,Melbourne,Melbourne,20,2.24,7.4,8.46,70.8,15.0,10.3,1.3,2026,Key Forward
+181,Key Forward,22,Mabior Chol,Hawthorn,Hawthorn,20,2.22,7.37,8.48,58.9,2.0,9.45,1.55,2026,Interchange
+182,Gen. Forward,37,Matthew Cottrell,Carlton,Carlton,14,2.2,7.77,7.16,64.43,0.0,14.64,0.43,2026,Gen. Forward
+183,Ruck,12,Kieren Briggs,Richmond,Greater Western Sydney,18,2.16,10.68,11.54,83.17,2.0,11.94,0.11,2026,Interchange
+184,Gen. Defender,39,Kane Farrell,Port Adelaide,Port Adelaide,13,2.15,8.24,8.79,86.46,6.0,19.31,0.15,2026,Gen. Defender
+185,Gen. Forward,38,Isaiah Dudley,Fremantle,Fremantle,27,2.13,7.71,8.8,59.52,3.0,10.56,1.26,2026,Gen. Forward
+186,Gen. Forward,39,Michael Frederick,Fremantle,Fremantle,22,2.13,7.71,8.27,63.23,11.0,11.64,1.23,2026,Gen. Forward
+187,Key Defender,11,Jacob Weitering,Carlton,Carlton,14,2.13,8.81,9.51,79.64,1.0,14.21,0.0,2026,Key Defender
+188,Gen. Defender,40,Nick Haynes,Carlton,Carlton,19,2.13,8.22,8.65,78.32,2.0,18.1,0.0,2026,Gen. Defender
+189,Midfielder,54,Ryley Sanders,Western Bulldogs,Western Bulldogs,23,2.13,9.86,10.51,85.78,11.0,22.83,0.22,2026,Midfielder
+190,Midfielder,55,Harvey Thomas,Greater Western Sydney,Greater Western Sydney,22,2.12,9.85,11.18,80.36,7.0,19.23,0.41,2026,Midfielder
+191,Mid-Forward,12,Toby Bedford,Greater Western Sydney,Greater Western Sydney,17,2.07,8.72,9.88,67.88,4.0,14.06,0.65,2026,Gen. Forward
+192,Gen. Defender,41,Josh Weddle,Hawthorn,Hawthorn,22,2.04,8.14,8.65,70.54,3.0,15.27,0.32,2026,Gen. Defender
+193,Gen. Defender,42,Liam Baker,West Coast,West Coast,20,2.03,8.12,8.56,67.8,1.0,16.9,0.4,2026,Gen. Defender
+194,Gen. Forward,40,Callum Brown,Greater Western Sydney,Greater Western Sydney,18,2.02,7.6,8.19,56.28,3.0,10.33,1.22,2026,Gen. Forward
+195,Gen. Defender,43,Nic Newman,Carlton,Carlton,16,2.02,8.11,8.86,81.94,2.0,21.38,0.06,2026,Interchange
+196,Key Forward,23,Cooper Sharman,St Kilda,St Kilda,21,2.0,7.16,7.8,62.14,11.0,11.24,1.24,2026,Interchange
+197,Midfielder,56,Will Setterfield,Essendon,Essendon,11,2.0,9.73,10.94,89.36,7.0,23.27,0.27,2026,Midfielder
+198,Gen. Defender,44,Luke Ryan,Fremantle,Fremantle,26,1.99,8.08,7.89,87.42,7.0,19.77,0.0,2026,Gen. Defender
+199,Midfielder,57,Hugh McCluggage,Brisbane,Brisbane,17,1.95,9.68,8.96,74.12,20.0,17.88,0.76,2026,Midfielder
+200,Gen. Defender,45,Jaspa Fletcher,Brisbane,Brisbane,27,1.94,8.04,8.22,73.04,2.0,18.96,0.11,2026,Gen. Defender
+201,Key Forward,24,Jye Amiss,Fremantle,Fremantle,26,1.93,7.08,8.12,67.96,51.0,9.27,2.46,2026,Key Forward
+202,Mid-Forward,13,Sam Lalor,Richmond,Richmond,12,1.9,8.55,9.76,72.5,1.0,13.92,1.08,2026,Midfielder
+203,Key Defender,12,Reuben Ginbey,West Coast,West Coast,13,1.89,8.57,10.02,73.39,18.0,13.15,0.0,2026,Key Defender
+204,Gen. Forward,41,Jack Higgins,St Kilda,St Kilda,16,1.87,7.45,7.61,63.62,7.0,10.38,1.81,2026,Gen. Forward
+205,Key Forward,25,Patrick Voss,Fremantle,Fremantle,26,1.86,7.02,7.58,65.31,23.0,10.69,1.88,2026,Interchange
+206,Gen. Defender,46,Tanner Bruhn,Geelong,Geelong,23,1.85,7.94,8.22,82.48,16.0,21.48,0.04,2026,Gen. Defender
+207,Gen. Defender,47,Miles Bergman,Port Adelaide,Port Adelaide,16,1.84,7.93,8.55,72.56,1.0,16.88,0.25,2026,Gen. Defender
+208,Midfielder,58,Jase Burgoyne,Port Adelaide,Port Adelaide,23,1.83,9.57,9.82,90.35,14.0,21.87,0.44,2026,Midfielder
+209,Key Defender,13,Daniel Turner,Melbourne,Melbourne,20,1.83,8.52,9.17,72.75,12.0,14.6,0.1,2026,Key Defender
+210,Ruck,13,Sam Draper,Brisbane,Brisbane,26,1.82,10.35,10.85,69.69,8.0,10.0,0.65,2026,Ruck
+211,Midfielder,59,Jack Macrae,St Kilda,St Kilda,12,1.81,9.54,9.44,75.92,3.0,21.67,0.0,2026,Midfielder
+212,Gen. Defender,48,Karl Worner,Fremantle,Fremantle,27,1.78,7.87,8.4,83.93,15.0,18.63,0.0,2026,Gen. Defender
+213,Mid-Forward,14,Jack Graham,West Coast,West Coast,13,1.73,8.39,7.93,77.85,1.0,18.15,0.31,2026,Gen. Forward
+214,Key Forward,26,Nick Larkey,North Melbourne,North Melbourne,23,1.73,6.89,7.0,66.26,10.0,10.0,1.96,2026,Interchange
+215,Gen. Defender,49,Keidean Coleman,Essendon,Brisbane,13,1.73,7.82,8.95,72.85,0.0,16.23,0.15,2026,Gen. Defender
+216,Midfielder,60,Darcy Parish,Essendon,Essendon,14,1.71,9.44,10.06,84.07,21.0,24.5,0.14,2026,Midfielder
+217,Gen. Forward,42,Tom Cole,West Coast,West Coast,17,1.7,7.28,7.62,58.47,0.0,12.35,0.53,2026,Gen. Forward
+218,Gen. Forward,43,Leonardo Lombard,Gold Coast,Gold Coast,23,1.68,7.25,8.95,62.22,1.0,14.91,0.78,2026,Gen. Forward
+219,Key Defender,14,Connor O'Sullivan,Geelong,Geelong,25,1.67,8.36,8.88,71.96,20.0,15.04,0.04,2026,Key Defender
+220,Ruck,14,Bailey J. Williams,West Coast,West Coast,19,1.67,10.2,11.51,91.68,15.0,13.21,0.42,2026,Ruck
+221,Gen. Defender,50,Rory Laird,Adelaide,Adelaide,20,1.67,7.76,7.19,86.45,9.0,23.3,0.05,2026,Gen. Defender
+222,Gen. Forward,44,Tom Powell,North Melbourne,North Melbourne,8,1.66,7.24,6.72,67.62,0.0,16.75,0.38,2026,Gen. Forward
+223,Key Defender,15,Sam De Koning,Geelong,Geelong,19,1.66,8.34,9.18,68.1,6.0,14.37,0.05,2026,Key Defender
+224,Gen. Defender,51,Jayden Short,Richmond,Richmond,21,1.66,7.75,7.7,87.14,10.0,22.48,0.14,2026,Gen. Defender
+225,Gen. Forward,45,Brad Close,Geelong,Geelong,18,1.64,7.22,7.79,52.0,0.0,10.61,0.61,2026,Interchange
+226,Gen. Forward,46,Zac Taylor,Adelaide,Adelaide,22,1.63,7.21,8.11,58.54,0.0,12.27,0.59,2026,Gen. Forward
+227,Key Forward,27,Mitch McGovern,Carlton,Carlton,25,1.63,6.79,7.06,61.72,0.0,10.36,1.36,2026,Key Forward
+228,Midfielder,61,Sam Flanders,St Kilda,St Kilda,12,1.61,9.35,9.97,91.0,2.0,23.17,0.08,2026,Midfielder
+229,Gen. Defender,52,Isaac Quaynor,Collingwood,Collingwood,21,1.59,7.68,8.18,75.24,6.0,17.05,0.0,2026,Gen. Defender
+230,Key Defender,16,James O'Donnell,Western Bulldogs,Western Bulldogs,21,1.58,8.26,9.53,63.9,6.0,10.29,0.0,2026,Key Defender
+231,Gen. Defender,53,Karl Amon,Hawthorn,Hawthorn,20,1.56,7.65,7.38,76.1,2.0,20.55,0.0,2026,Gen. Defender
+232,Mid-Forward,15,Stephen Coniglio,Greater Western Sydney,Greater Western Sydney,21,1.53,8.19,9.04,69.24,12.0,16.81,0.62,2026,Interchange
+233,Gen. Defender,54,Darcy Byrne-Jones,Port Adelaide,Port Adelaide,22,1.51,7.6,7.58,81.82,16.0,20.32,0.18,2026,Gen. Defender
+234,Mid-Forward,16,Jake Soligo,Adelaide,Adelaide,22,1.51,8.16,7.93,67.23,0.0,16.27,0.41,2026,Midfielder
+235,Gen. Forward,47,Campbell Lake,St Kilda,St Kilda,10,1.49,7.07,8.42,54.0,0.0,10.7,0.5,2026,Gen. Forward
+236,Key Defender,17,Jake Lever,Melbourne,Melbourne,22,1.49,8.17,8.77,71.68,7.0,14.77,0.0,2026,Key Defender
+237,Ruck,15,Ned Moyle,Gold Coast,Gold Coast,16,1.47,10.0,11.12,86.06,10.0,9.62,0.25,2026,Ruck
+238,Ruck,16,Jarrod Witts,Gold Coast,Gold Coast,13,1.47,9.99,10.06,72.31,8.0,10.23,0.15,2026,Interchange
+239,Key Forward,28,Jake Waterman,West Coast,West Coast,23,1.46,6.62,6.76,71.78,20.0,12.26,2.13,2026,Key Forward
+240,Key Forward,29,Ben King,Hawthorn,Gold Coast,23,1.45,6.61,7.06,58.56,12.0,7.61,2.61,2026,
+241,Gen. Forward,48,Angus Anderson,Collingwood,Collingwood,17,1.45,7.03,7.68,56.76,0.0,11.59,1.18,2026,Gen. Forward
+242,Gen. Defender,55,Mark O'Connor,Geelong,Geelong,22,1.45,7.54,8.59,66.68,2.0,14.41,0.18,2026,Gen. Defender
+243,Ruck,17,Lloyd Meek,Hawthorn,Hawthorn,25,1.43,9.96,9.75,81.2,8.0,11.72,0.16,2026,Ruck
+244,Gen. Forward,49,Ben Long,Gold Coast,Gold Coast,21,1.42,7.0,7.22,54.05,5.0,10.14,1.33,2026,Gen. Forward
+245,Gen. Forward,50,Corey Durdin,Port Adelaide,Port Adelaide,23,1.41,6.99,7.82,55.7,0.0,9.26,1.39,2026,Gen. Forward
+246,Key Forward,30,Mitch Georgiades,Port Adelaide,Port Adelaide,21,1.4,6.56,6.63,70.29,20.0,12.38,2.43,2026,Key Forward
+247,Mid-Forward,17,Ned Long,Collingwood,Collingwood,22,1.37,8.03,7.88,70.18,0.0,16.23,0.32,2026,Interchange
+248,Midfielder,62,Matthew Johnson,Fremantle,Fremantle,26,1.37,9.1,9.85,71.69,12.0,17.46,0.23,2026,Midfielder
+249,Gen. Defender,56,Zach Guthrie,Geelong,Geelong,25,1.35,7.44,7.66,71.16,1.0,16.0,0.04,2026,Interchange
+250,Midfielder,63,Cam Mackenzie,Hawthorn,Hawthorn,23,1.35,9.08,9.93,73.74,15.0,20.04,0.17,2026,Midfielder
+251,Key Defender,18,Jack Silvagni,St Kilda,St Kilda,23,1.34,8.02,8.14,72.09,3.0,14.22,0.22,2026,Key Defender
+252,Key Defender,19,Sam Taylor,Greater Western Sydney,Greater Western Sydney,12,1.32,8.01,8.32,62.5,7.0,11.17,0.0,2026,Key Defender
+253,Midfielder,64,Massimo D'Ambrosio,Hawthorn,Hawthorn,25,1.3,9.03,9.46,78.68,6.0,20.12,0.2,2026,Interchange
+254,Key Defender,20,Ben Miller,Richmond,Richmond,21,1.27,7.96,8.24,73.48,1.0,13.71,0.0,2026,Key Defender
+255,Gen. Defender,57,Nick Vlastuin,Richmond,Richmond,22,1.27,7.37,7.1,73.04,3.0,15.82,0.04,2026,Gen. Defender
+256,Gen. Forward,51,Archie Perkins,Essendon,Essendon,16,1.27,6.85,7.08,59.06,0.0,14.19,0.44,2026,Gen. Forward
+257,Gen. Forward,52,Malcolm Rosas,Sydney,Sydney,16,1.25,6.83,8.89,47.75,10.0,8.88,1.0,2026,Gen. Forward
+258,Gen. Defender,58,Koltyn Tholstrup,Melbourne,Melbourne,24,1.24,7.33,8.48,72.62,7.0,17.58,0.12,2026,Gen. Defender
+259,Midfielder,65,Jai Serong,Sydney,Sydney,24,1.24,8.97,9.42,75.58,10.0,18.12,0.29,2026,Interchange
+260,Mid-Forward,18,Hugo Ralphsmith,Richmond,Richmond,13,1.23,7.88,8.93,60.85,0.0,14.62,0.46,2026,Midfielder
+261,Midfielder,66,Daniel Curtin,Adelaide,Adelaide,18,1.21,8.94,9.76,69.5,8.0,15.83,0.22,2026,Midfielder
+262,Gen. Forward,53,Liam Ryan,St Kilda,St Kilda,17,1.2,6.78,7.28,48.65,17.0,7.76,1.94,2026,Gen. Forward
+263,Midfielder,67,James Peatling,Adelaide,Adelaide,21,1.19,8.93,9.03,79.48,4.0,19.62,0.19,2026,Interchange
+264,Midfielder,68,Conor Nash,Hawthorn,Hawthorn,10,1.17,8.9,9.85,79.1,6.0,19.1,0.2,2026,Interchange
+265,Key Defender,21,Noah Balta,Richmond,Richmond,17,1.17,7.85,8.78,65.53,10.0,12.59,0.65,2026,Key Defender
+266,Key Defender,22,Jack Buckley,Greater Western Sydney,Greater Western Sydney,9,1.17,7.85,8.79,56.33,0.0,11.11,0.0,2026,Key Defender
+267,Key Defender,23,Billy Frampton,Collingwood,Collingwood,24,1.15,7.84,8.52,62.75,5.0,11.67,0.0,2026,Key Defender
+268,Key Defender,24,Mark Keane,Adelaide,Adelaide,11,1.15,7.83,8.11,66.27,9.0,15.18,0.0,2026,Key Defender
+269,Gen. Defender,59,Heath Chapman,Fremantle,Fremantle,26,1.13,7.22,7.86,69.0,1.0,15.35,0.04,2026,Gen. Defender
+270,Gen. Defender,60,Kyle Langford,Essendon,Essendon,19,1.13,7.22,8.0,67.0,0.0,15.68,0.21,2026,Interchange
+271,Gen. Defender,61,Lachlan Bramble,Western Bulldogs,Western Bulldogs,25,1.09,7.18,7.86,64.68,6.0,16.24,0.16,2026,Gen. Defender
+272,Mid-Forward,19,Sullivan Robey,Essendon,Essendon,15,1.08,7.74,8.65,61.53,2.0,16.07,0.6,2026,Gen. Forward
+273,Midfielder,69,Ed Langdon,Melbourne,Melbourne,24,1.07,8.81,9.27,78.96,9.0,19.38,0.5,2026,Midfielder
+274,Gen. Defender,62,Luke Nankervis,Adelaide,Adelaide,18,1.06,7.15,8.56,67.39,0.0,15.33,0.28,2026,Gen. Defender
+275,Gen. Defender,63,Liam Duggan,West Coast,West Coast,22,1.05,7.15,7.1,75.23,0.0,18.23,0.04,2026,Gen. Defender
+276,Midfielder,70,Edward Allan,Collingwood,Collingwood,19,1.05,8.78,10.44,68.53,1.0,16.58,0.32,2026,Interchange
+277,Ruck,18,Peter Wright,Essendon,Essendon,18,1.04,9.56,10.13,78.83,13.0,12.06,1.56,2026,Ruck
+278,Mid-Forward,20,Caleb Windsor,Melbourne,Melbourne,21,1.03,7.69,8.8,59.33,7.0,15.24,0.43,2026,Gen. Forward
+279,Midfielder,71,Mason Wood,St Kilda,St Kilda,20,1.02,8.76,9.38,75.45,0.0,16.8,0.4,2026,Interchange
+280,Gen. Defender,64,Marcus Herbert,West Coast,West Coast,10,0.99,7.08,7.45,85.1,4.0,21.6,0.0,2026,Interchange
+281,Midfielder,72,Harvey Langford,Melbourne,Melbourne,24,0.98,8.71,9.31,66.46,15.0,16.25,0.96,2026,Midfielder
+282,Midfielder,73,James Worpel,Geelong,Geelong,11,0.95,8.69,9.27,74.91,2.0,18.36,0.36,2026,Interchange
+283,Midfielder,74,Matt Roberts,Sydney,Sydney,21,0.95,8.68,9.36,71.0,0.0,17.33,0.19,2026,Interchange
+284,Key Defender,25,Tylar Young,West Coast,West Coast,23,0.95,7.63,7.47,66.61,0.0,13.52,0.0,2026,Key Defender
+285,Midfielder,75,Angus Sheldrick,Sydney,Sydney,20,0.95,8.68,9.46,68.05,0.0,19.5,0.25,2026,Interchange
+286,Gen. Defender,65,Cameron Zurhaar,North Melbourne,North Melbourne,23,0.94,7.04,7.15,71.13,5.0,15.35,0.44,2026,Gen. Defender
+287,Key Forward,31,Jobe Shanahan,West Coast,West Coast,23,0.94,6.09,7.16,56.74,5.0,8.61,1.26,2026,Key Forward
+288,Key Forward,32,Tim Membrey,Collingwood,Collingwood,20,0.89,6.05,6.5,64.0,7.0,11.3,1.65,2026,Key Forward
+289,Midfielder,76,Jack Bowes,Essendon,Geelong,9,0.89,8.62,9.98,65.33,0.0,17.56,0.78,2026,Midfielder
+290,Midfielder,77,Finn O'Sullivan,North Melbourne,North Melbourne,19,0.87,8.6,9.82,72.58,13.0,19.79,0.26,2026,Midfielder
+291,Key Forward,33,Nate Caddy,Essendon,Essendon,22,0.87,6.02,6.88,56.77,9.0,10.41,2.09,2026,Key Forward
+292,Gen. Defender,66,Billy Wilson,Carlton,Carlton,17,0.86,6.96,7.55,77.0,0.0,19.94,0.0,2026,Interchange
+293,Midfielder,78,Ryan Angwin,Greater Western Sydney,Greater Western Sydney,20,0.86,8.59,9.22,68.15,1.0,16.55,0.35,2026,Interchange
+294,Key Defender,26,Noah Mraz,Hawthorn,Hawthorn,4,0.84,7.52,10.2,84.25,0.0,15.0,0.25,2026,Interchange
+295,Key Forward,34,Jake Riccardi,Greater Western Sydney,Greater Western Sydney,9,0.83,5.99,6.8,61.44,0.0,11.56,1.56,2026,Key Forward
+296,Midfielder,79,Ollie Wines,Port Adelaide,Port Adelaide,19,0.82,8.55,8.32,80.74,8.0,21.79,0.16,2026,Midfielder
+297,Key Defender,27,Esava Ratugolea,Port Adelaide,Port Adelaide,8,0.81,7.49,8.2,64.5,10.0,10.75,0.0,2026,Key Defender
+298,Gen. Defender,67,Jaxon Prior,Essendon,Essendon,22,0.8,6.9,7.2,69.96,0.0,16.59,0.04,2026,Interchange
+299,Gen. Defender,68,Hugo Hall-Kahan,Adelaide,Adelaide,13,0.8,6.89,7.33,74.85,0.0,19.92,0.08,2026,Interchange
+300,Midfielder,80,Brayden Cook,Adelaide,Adelaide,24,0.77,8.51,9.7,71.96,6.0,16.67,0.5,2026,Interchange
+301,Gen. Forward,54,Joe Berry,Port Adelaide,Port Adelaide,23,0.76,6.34,6.99,57.65,0.0,12.96,0.61,2026,Gen. Forward
+302,Mid-Forward,21,Dyson Sharp,Essendon,Essendon,15,0.76,7.42,7.61,69.8,1.0,17.67,0.2,2026,Gen. Forward
+303,Gen. Defender,69,Joe Fonti,Greater Western Sydney,Greater Western Sydney,22,0.75,6.84,7.28,70.14,2.0,17.55,0.09,2026,Gen. Defender
+304,Midfielder,81,Alex Davies,Gold Coast,Gold Coast,6,0.73,8.47,8.62,64.83,0.0,16.17,0.5,2026,Midfielder
+305,Gen. Forward,55,Arthur Jones,Western Bulldogs,Western Bulldogs,20,0.73,6.31,7.12,58.5,4.0,11.4,1.35,2026,Gen. Forward
+306,Key Forward,35,Oscar Allen,Brisbane,Brisbane,15,0.73,5.89,6.84,52.4,0.0,7.73,1.67,2026,Key Forward
+307,Ruck,19,Darcy Fort,Brisbane,Brisbane,26,0.71,9.24,9.74,65.61,0.0,10.77,0.31,2026,Interchange
+308,Midfielder,82,Sam Swadling,Collingwood,Collingwood,9,0.71,8.44,9.48,74.0,2.0,20.0,0.67,2026,Interchange
+309,Gen. Forward,56,Hussien El Achkar,Essendon,Essendon,9,0.68,6.26,7.69,42.89,0.0,7.33,1.11,2026,Gen. Forward
+310,Midfielder,83,Connor Rozee,Port Adelaide,Port Adelaide,2,0.68,8.41,4.4,80.0,0.0,22.5,0.0,2026,Midfielder
+311,Gen. Forward,57,Isaac Kako,Essendon,Essendon,15,0.67,6.25,6.39,46.27,7.0,10.93,0.6,2026,Interchange
+312,Midfielder,84,Elliot Yeo,West Coast,West Coast,21,0.65,8.39,8.78,71.95,8.0,16.67,0.62,2026,Midfielder
+313,Key Defender,28,Lewis Melican,Sydney,Sydney,11,0.61,7.29,8.53,56.36,0.0,11.09,0.0,2026,Key Defender
+314,Midfielder,85,Elijah Tsatas,North Melbourne,Essendon,6,0.6,8.34,9.67,82.5,0.0,24.17,0.17,2026,Interchange
+315,Key Defender,29,Tom Barrass,Hawthorn,Hawthorn,21,0.6,7.28,7.81,54.05,15.0,8.81,0.05,2026,
+316,Midfielder,86,Lachie Weller,Gold Coast,Gold Coast,11,0.59,8.32,9.89,64.73,0.0,14.46,0.46,2026,Interchange
+317,Midfielder,87,Levi Ashcroft,Brisbane,Brisbane,27,0.59,8.32,8.59,74.52,9.0,19.44,0.56,2026,Midfielder
+318,Midfielder,88,Brayden Fiorini,Essendon,Essendon,2,0.59,8.32,7.1,57.5,0.0,15.0,1.0,2026,Interchange
+319,Gen. Defender,70,Tom Brown,Richmond,Richmond,18,0.58,6.67,6.94,63.56,1.0,15.17,0.06,2026,Gen. Defender
+320,Midfielder,89,Jye Caldwell,Essendon,Essendon,17,0.56,8.3,7.37,75.76,0.0,18.0,0.35,2026,Interchange
+321,Key Defender,30,Charlie Comben,North Melbourne,North Melbourne,22,0.55,7.24,7.59,66.54,16.0,11.91,0.04,2026,Key Defender
+322,Gen. Defender,71,Lachlan Cowan,Carlton,Carlton,24,0.55,6.65,6.96,66.71,2.0,15.54,0.0,2026,Interchange
+323,Gen. Defender,72,Harry Perryman,Collingwood,Collingwood,16,0.54,6.64,6.88,63.19,3.0,16.31,0.0,2026,Interchange
+324,Key Forward,36,Mykelti Lefau,Richmond,Richmond,21,0.53,5.69,6.85,53.67,0.0,7.9,1.1,2026,Key Forward
+325,Key Defender,31,Nick Murray,Adelaide,Adelaide,11,0.53,7.22,8.83,69.73,0.0,12.36,0.18,2026,Key Defender
+326,Gen. Defender,73,Logan Evans,Port Adelaide,Port Adelaide,19,0.53,6.63,6.58,75.68,0.0,17.47,0.1,2026,Gen. Defender
+327,Key Forward,37,Hayden McLean,Sydney,Sydney,12,0.53,5.69,6.75,56.67,0.0,9.0,1.33,2026,Interchange
+328,Key Forward,38,Brodie Kemp,Carlton,Carlton,25,0.51,5.67,6.02,64.48,8.0,11.16,1.56,2026,Interchange
+329,Midfielder,90,Xavier O'Halloran,Greater Western Sydney,Greater Western Sydney,14,0.48,8.22,9.31,61.64,0.0,16.07,0.29,2026,Interchange
+330,Midfielder,91,Willem Duursma,West Coast,West Coast,22,0.48,8.21,8.36,74.23,0.0,17.14,0.64,2026,Midfielder
+331,Mid-Forward,22,Mattaes Phillipou,St Kilda,St Kilda,21,0.47,7.13,7.86,66.19,0.0,17.05,0.48,2026,Interchange
+332,Midfielder,92,Jarrod Berry,Brisbane,Brisbane,22,0.47,8.2,8.02,74.46,14.0,18.32,0.23,2026,Interchange
+333,Midfielder,93,Jai Culley,Melbourne,Melbourne,7,0.46,8.2,7.93,60.0,0.0,12.29,0.14,2026,Interchange
+334,Gen. Forward,58,Rhyan Mansell,Richmond,Richmond,6,0.44,6.02,5.73,55.5,0.0,11.0,1.33,2026,Gen. Forward
+335,Key Defender,32,Alex Pearce,Fremantle,Fremantle,24,0.43,7.12,7.57,46.54,18.0,8.67,0.0,2026,Key Defender
+336,Key Forward,39,Eric Hipwood,Brisbane,Brisbane,14,0.43,5.59,6.56,58.79,0.0,10.36,1.43,2026,Interchange
+337,Key Defender,33,William Edwards,Sydney,Sydney,14,0.43,7.11,8.23,53.14,1.0,10.93,0.0,2026,Interchange
+338,Gen. Defender,74,Oscar Ryan,Adelaide,Adelaide,2,0.41,6.51,9.95,88.0,0.0,16.0,0.5,2026,Interchange
+339,Gen. Defender,75,Josh Lindsay,West Coast,West Coast,15,0.41,6.5,6.88,68.27,0.0,18.67,0.07,2026,Interchange
+340,Gen. Defender,76,Changkuoth Jiath,Melbourne,Melbourne,16,0.4,6.49,7.06,64.94,2.0,14.69,0.0,2026,Gen. Defender
+341,Gen. Forward,59,Jack Martin,Geelong,Geelong,18,0.39,5.97,5.53,56.61,3.0,11.17,1.22,2026,Interchange
+342,Gen. Defender,77,Mitchell Hinge,Adelaide,Adelaide,1,0.37,6.47,8.3,44.0,0.0,10.0,0.0,2026,Interchange
+343,Key Defender,34,Buku Khamis,Western Bulldogs,Western Bulldogs,25,0.35,7.03,7.64,57.68,3.0,11.44,0.04,2026,Key Defender
+344,Mid-Forward,23,Jack Lukosius,Port Adelaide,Port Adelaide,8,0.35,7.0,8.31,67.0,0.0,11.5,0.75,2026,Interchange
+345,Gen. Forward,60,Jake Rogers,Gold Coast,Gold Coast,9,0.34,5.91,7.57,48.0,0.0,10.0,0.44,2026,Interchange
+346,Midfielder,94,Mark Blicavs,Geelong,Geelong,20,0.34,8.07,8.07,64.75,5.0,13.2,0.25,2026,Interchange
+347,Gen. Defender,78,Judd McVee,Fremantle,Fremantle,24,0.33,6.43,7.07,57.96,0.0,15.04,0.04,2026,Interchange
+348,Midfielder,95,James Jordon,Sydney,Sydney,22,0.33,8.06,8.96,63.73,3.0,15.18,0.23,2026,
+349,Key Defender,35,Zach Reid,Essendon,Essendon,23,0.33,7.01,6.73,66.09,7.0,13.52,0.04,2026,Key Defender
+350,Gen. Forward,61,Lincoln McCarthy,Brisbane,Brisbane,8,0.29,5.87,6.11,57.75,0.0,13.0,0.75,2026,Interchange
+351,Midfielder,96,Jack Viney,West Coast,Melbourne,1,0.29,8.03,6.3,55.0,,13.0,0.0,2026,Midfielder
+352,Gen. Defender,79,Christian Salem,Melbourne,Melbourne,9,0.28,6.37,5.94,58.89,0.0,15.89,0.11,2026,Gen. Defender
+353,Gen. Forward,62,Talor Byrne,Carlton,Carlton,20,0.27,5.84,5.86,53.8,8.0,8.85,0.75,2026,
+354,Gen. Forward,63,Oliver Wiltshire,Geelong,Geelong,16,0.26,5.84,6.44,50.5,0.0,11.31,0.88,2026,
+355,Gen. Defender,80,Jhye Clark,Geelong,Geelong,9,0.25,6.35,7.96,68.33,0.0,16.33,0.33,2026,
+356,Ruck,20,Ned Reeves,Hawthorn,Hawthorn,15,0.23,8.76,9.37,66.8,0.0,7.47,0.33,2026,Interchange
+357,Key Defender,36,James Borlase,Adelaide,Adelaide,19,0.23,6.91,7.93,58.63,4.0,10.21,0.0,2026,
+358,Gen. Defender,81,Luke McDonald,North Melbourne,North Melbourne,18,0.21,6.3,6.09,67.28,0.0,16.0,0.06,2026,Interchange
+359,Gen. Defender,82,Blake Howes,Melbourne,Melbourne,20,0.18,6.27,7.06,64.0,1.0,15.15,0.0,2026,Interchange
+360,Midfielder,97,Marcus Windhager,St Kilda,St Kilda,23,0.18,7.91,7.34,78.22,1.0,22.87,0.17,2026,Interchange
+361,Midfielder,98,Harry Morrison,Hawthorn,Hawthorn,15,0.18,7.91,8.07,69.13,7.0,17.6,0.33,2026,
+362,Gen. Forward,64,Charlie Spargo,North Melbourne,North Melbourne,19,0.17,5.75,6.2,51.42,0.0,12.74,0.63,2026,Gen. Forward
+363,Mid-Forward,24,Taj Hotton,Richmond,Richmond,10,0.16,6.82,6.84,60.6,0.0,13.0,0.1,2026,Gen. Forward
+364,Ruck,21,Nicholas Madden,Greater Western Sydney,Greater Western Sydney,9,0.16,8.68,7.8,73.22,0.0,12.44,0.11,2026,Ruck
+365,Key Defender,37,Brennan Cox,Fremantle,Fremantle,18,0.16,6.84,6.99,60.44,4.0,11.61,0.0,2026,Key Defender
+366,Key Defender,38,Jedd Busslinger,Western Bulldogs,Western Bulldogs,8,0.12,6.8,9.15,70.38,0.0,16.12,0.0,2026,Interchange
+367,Key Forward,40,Jesse Hogan,Collingwood,Greater Western Sydney,9,0.11,5.26,4.37,55.78,0.0,9.0,1.33,2026,Interchange
+368,Midfielder,99,Isaac Cumming,Adelaide,Adelaide,17,0.1,7.83,8.27,67.12,0.0,14.0,0.47,2026,
+369,Key Forward,41,Brody Mihocek,Melbourne,Melbourne,10,0.08,5.24,6.05,46.0,0.0,7.1,1.6,2026,Interchange
+370,Key Forward,42,Archer May,Essendon,Essendon,10,0.07,5.23,6.37,43.0,0.0,5.8,1.4,2026,Key Forward
+371,Ruck,22,Matt Flynn,West Coast,West Coast,4,0.07,8.59,9.0,73.5,0.0,9.75,0.25,2026,Interchange
+372,Ruck,23,Rory Lobb,Western Bulldogs,Western Bulldogs,22,0.07,8.59,8.49,71.68,3.0,11.14,0.23,2026,Interchange
+373,Gen. Forward,65,Christopher Scerri,Fremantle,Fremantle,9,0.06,5.63,6.28,46.22,0.0,9.56,0.11,2026,Gen. Forward
+374,Gen. Defender,83,Sam Wicks,Sydney,Sydney,20,0.05,6.14,6.8,59.75,0.0,16.15,0.05,2026,Gen. Defender
+375,Gen. Forward,66,Corey Warner,Sydney,Sydney,5,0.04,5.62,6.34,40.2,0.0,11.0,0.4,2026,
+376,Gen. Forward,67,Caiden Cleary,Sydney,Sydney,11,0.04,5.62,6.33,54.82,0.0,13.36,0.36,2026,
+377,Key Defender,39,Jayden Laverde,Greater Western Sydney,Greater Western Sydney,19,0.03,6.71,7.01,65.21,1.0,14.21,0.0,2026,Interchange
+378,Gen. Forward,68,Callum Ah Chee,Adelaide,Adelaide,9,0.02,5.6,4.94,52.56,1.0,10.89,1.0,2026,
+379,Key Forward,43,Jed Walter,Gold Coast,Gold Coast,18,0.01,5.17,6.29,50.72,0.0,7.83,1.83,2026,Key Forward
+380,Key Defender,40,Harry Dean,Carlton,Carlton,22,0.0,6.69,6.94,59.54,0.0,11.73,0.04,2026,Key Defender
+381,Midfielder,100,Cooper Lord,Carlton,Carlton,11,0.0,7.73,8.06,75.82,0.0,20.09,0.36,2026,Midfielder
+386,Gen. Defender,84,Harry Kyle,Sydney,Sydney,12,0.0,6.09,7.32,47.42,0.0,11.58,0.08,2026,Gen. Defender
+384,Key Defender,41,Jack Scrimshaw,Hawthorn,Hawthorn,6,0.0,6.68,6.72,61.83,1.0,17.33,0.0,2026,
+382,Gen. Forward,69,Luke Kennedy,Western Bulldogs,Western Bulldogs,8,0.0,5.58,6.34,44.5,0.0,10.38,0.25,2026,Gen. Forward
+385,Ruck,24,Tom De Koning,St Kilda,St Kilda,20,0.0,8.53,7.82,70.65,7.0,12.8,0.55,2026,Ruck
+383,Key Forward,44,Will Lewis,Western Bulldogs,Western Bulldogs,13,0.0,5.16,6.53,47.0,0.0,8.62,1.15,2026,Interchange
+387,Midfielder,101,Jacob Hopper,Richmond,Richmond,12,-0.0,7.73,7.08,66.33,0.0,21.42,0.0,2026,Midfielder
+388,Gen. Defender,85,Josh Lai,Port Adelaide,Port Adelaide,19,-0.02,6.07,6.58,57.58,2.0,11.79,0.0,2026,Interchange
+389,Key Defender,42,Ty Gallop,Brisbane,Brisbane,21,-0.03,6.65,7.17,58.19,1.0,9.33,0.05,2026,
+390,Gen. Defender,86,Hunter Clark,St Kilda,St Kilda,7,-0.05,6.04,6.77,61.43,0.0,14.14,0.0,2026,Gen. Defender
+391,Key Defender,43,Lachie Jones,Port Adelaide,Port Adelaide,20,-0.05,6.63,6.71,59.7,0.0,12.6,0.1,2026,Interchange
+392,Mid-Forward,25,Will Graham,Gold Coast,Gold Coast,12,-0.06,6.6,6.17,53.67,0.0,10.83,0.42,2026,Interchange
+393,Key Defender,44,Jack Henry,Geelong,Geelong,21,-0.06,6.62,6.57,56.19,1.0,9.52,0.29,2026,
+394,Gen. Defender,87,Jacob Farrow,Essendon,Essendon,21,-0.1,5.99,5.8,70.1,0.0,17.62,0.19,2026,
+395,Gen. Forward,70,Bailey Laurie,Melbourne,Melbourne,17,-0.11,5.47,6.04,49.65,2.0,12.53,0.76,2026,Interchange
+396,Midfielder,102,Dylan Stephens,North Melbourne,North Melbourne,23,-0.11,7.62,7.59,75.39,7.0,19.91,0.17,2026,Interchange
+397,Gen. Forward,71,Billy Cootee,Sydney,Sydney,11,-0.12,5.46,5.56,51.36,0.0,10.09,1.09,2026,
+398,Gen. Defender,88,Sam Banks,Richmond,Richmond,18,-0.12,5.98,5.75,60.72,0.0,16.39,0.06,2026,Gen. Defender
+399,Key Defender,45,Oscar McDonald,Fremantle,Fremantle,14,-0.13,6.56,6.86,67.14,8.0,12.79,0.07,2026,Interchange
+400,Ruck,25,Nick Bryan,Essendon,Essendon,13,-0.13,8.39,8.38,68.85,7.0,11.08,0.15,2026,
+401,Midfielder,103,Neil Erasmus,Fremantle,Fremantle,27,-0.14,7.6,7.57,69.82,0.0,17.37,0.3,2026,Interchange
+402,Midfielder,104,Billy Dowling,Adelaide,Adelaide,3,-0.14,7.59,9.1,71.0,1.0,14.67,1.0,2026,
+403,Key Forward,45,Joel Amartey,Carlton,Sydney,15,-0.15,5.01,6.09,54.07,9.0,8.2,1.87,2026,
+404,Gen. Forward,72,Cody Angove,Greater Western Sydney,Greater Western Sydney,1,-0.16,5.42,9.3,53.0,0.0,11.0,1.0,2026,
+405,Gen. Forward,73,Jesse Dattoli,Sydney,Sydney,5,-0.17,5.41,8.18,63.6,2.0,14.0,0.8,2026,
+406,Midfielder,105,Harry Rowston,Greater Western Sydney,Greater Western Sydney,12,-0.18,7.56,8.98,62.33,0.0,15.75,0.5,2026,
+407,Midfielder,106,Ryan Maric,West Coast,West Coast,12,-0.18,7.56,7.74,67.17,0.0,17.75,0.08,2026,Interchange
+408,Gen. Defender,89,Connor Budarick,Western Bulldogs,Western Bulldogs,16,-0.18,5.91,6.49,65.25,1.0,16.81,0.06,2026,Gen. Defender
+409,Gen. Forward,74,Josh Dolan,Western Bulldogs,Western Bulldogs,13,-0.19,5.39,6.32,47.77,0.0,11.23,0.38,2026,Interchange
+410,Key Defender,46,Griffin Logue,North Melbourne,North Melbourne,16,-0.2,6.48,6.59,54.62,0.0,11.62,0.0,2026,Key Defender
+411,Key Defender,47,Lachlan Blakiston,Essendon,Essendon,17,-0.2,6.48,6.75,50.65,0.0,8.88,0.12,2026,Key Defender
+412,Midfielder,107,Matthew Carroll,Carlton,Carlton,10,-0.21,7.53,9.32,61.2,7.0,14.0,0.9,2026,
+413,Gen. Forward,75,Luke Pedlar,Port Adelaide,Adelaide,10,-0.22,5.36,5.69,44.3,0.0,9.5,0.8,2026,Interchange
+414,Key Forward,46,Tom Lynch,Richmond,Richmond,15,-0.23,4.93,4.75,54.93,3.0,9.2,1.33,2026,Key Forward
+415,Ruck,26,Reilly O'Brien,Adelaide,Adelaide,2,-0.24,8.28,5.05,57.0,0.0,7.0,0.0,2026,
+416,Gen. Defender,90,Brady Hough,West Coast,West Coast,23,-0.25,5.85,5.63,58.7,2.0,12.7,0.26,2026,Interchange
+417,Midfielder,108,Xavier Duursma,Essendon,Essendon,18,-0.26,7.48,7.49,65.06,0.0,15.94,0.44,2026,
+418,Key Defender,48,Wade Derksen,Carlton,Carlton,15,-0.26,6.42,6.76,58.73,1.0,13.33,0.0,2026,
+419,Midfielder,109,Oisin Mullin,Geelong,Geelong,25,-0.27,7.46,8.46,59.88,22.0,13.76,0.12,2026,
+420,Gen. Forward,76,Maurice Rioli,Richmond,Richmond,10,-0.28,5.3,5.41,43.2,0.0,6.9,0.1,2026,Gen. Forward
+421,Gen. Defender,91,Xavier Lindsay,Melbourne,Melbourne,7,-0.3,5.8,7.01,61.86,0.0,14.57,0.14,2026,Interchange
+422,Gen. Forward,77,Zane Peucker,Richmond,Richmond,2,-0.3,5.28,7.05,40.5,0.0,8.5,0.5,2026,Interchange
+423,Midfielder,110,Corey Wagner,Fremantle,Fremantle,16,-0.31,7.42,7.16,67.75,0.0,16.94,0.0,2026,Interchange
+424,Gen. Forward,78,Harvey Harrison,Collingwood,Collingwood,12,-0.34,5.24,5.48,45.58,0.0,10.67,0.33,2026,
+425,Gen. Forward,79,Tom Hanily,Sydney,Sydney,7,-0.34,5.24,6.19,53.86,0.0,10.86,0.57,2026,
+426,Midfielder,111,Kane McAuliffe,Richmond,Richmond,10,-0.37,7.37,6.51,73.7,4.0,19.0,0.3,2026,Interchange
+427,Key Forward,47,Max Gruzewski,Greater Western Sydney,Greater Western Sydney,15,-0.38,4.78,5.41,51.93,0.0,8.47,1.33,2026,
+428,Midfielder,112,Bruce Reville,Brisbane,Brisbane,18,-0.42,7.31,8.24,63.11,1.0,15.33,0.28,2026,
+429,Ruck,27,Peter Ladhams,Sydney,Sydney,2,-0.44,8.08,15.55,72.0,1.0,14.5,0.5,2026,
+430,Gen. Forward,80,Christian Moraes,Port Adelaide,Port Adelaide,12,-0.44,5.13,5.1,50.83,0.0,14.08,0.25,2026,Interchange
+431,Midfielder,113,Roan Steele,Collingwood,Collingwood,19,-0.45,7.29,8.53,59.32,1.0,14.47,0.79,2026,
+432,Gen. Forward,81,Max Beattie,Hawthorn,Hawthorn,4,-0.45,5.13,5.72,44.0,0.0,7.5,0.75,2026,
+433,Ruck,28,William Green,Sydney,Sydney,3,-0.46,8.06,9.3,62.67,0.0,8.67,0.0,2026,
+434,Gen. Forward,82,Cody Weightman,Western Bulldogs,Western Bulldogs,11,-0.47,5.11,4.86,52.18,0.0,12.09,0.64,2026,Interchange
+435,Gen. Defender,92,Michael Sellwood,Western Bulldogs,Western Bulldogs,24,-0.48,5.62,5.65,60.5,8.0,12.62,0.0,2026,
+436,Midfielder,114,Jaeger O'Meara,Fremantle,Fremantle,6,-0.48,7.26,7.3,63.33,0.0,15.67,0.0,2026,
+437,Gen. Defender,93,Bailey Banfield,Essendon,Fremantle,1,-0.48,5.61,4.5,44.0,0.0,14.0,0.0,2026,
+438,Key Defender,49,Joel Hamling,Sydney,Sydney,11,-0.49,6.2,7.39,52.09,0.0,8.73,0.09,2026,
+439,Midfielder,115,Nathan O'Driscoll,Richmond,Fremantle,17,-0.49,7.25,7.58,65.82,1.0,17.0,0.29,2026,Interchange
+440,Midfielder,116,Ryan Byrnes,St Kilda,St Kilda,15,-0.49,7.24,7.91,64.07,0.0,16.87,0.27,2026,Interchange
+441,Key Forward,48,Todd Marshall,Port Adelaide,Port Adelaide,15,-0.5,4.66,5.41,48.8,0.0,10.07,0.53,2026,Key Forward
+442,Midfielder,117,Patrick Retschko,Richmond,Richmond,18,-0.51,7.22,7.08,70.11,6.0,18.78,0.06,2026,Interchange
+443,Midfielder,118,Joel Fitzgerald,Melbourne,Melbourne,11,-0.52,7.22,7.4,67.36,7.0,19.82,0.18,2026,
+444,Gen. Forward,83,Steely Green,Richmond,Richmond,20,-0.53,5.05,4.9,49.35,0.0,10.9,0.8,2026,
+445,Gen. Forward,84,Jacob Konstanty,North Melbourne,North Melbourne,10,-0.55,5.03,5.31,46.6,0.0,9.5,0.7,2026,Interchange
+446,Key Defender,50,Darcy Moore,Collingwood,Collingwood,4,-0.55,6.13,3.22,33.5,0.0,6.25,0.0,2026,
+447,Gen. Forward,85,Ashton Moir,Carlton,Carlton,2,-0.59,4.99,5.65,46.0,0.0,8.5,1.5,2026,
+448,Gen. Forward,86,Latrelle Pickett,Melbourne,Melbourne,16,-0.6,4.98,5.48,37.69,0.0,8.75,0.62,2026,
+449,Midfielder,119,Sam Clohesy,Gold Coast,Gold Coast,12,-0.62,7.11,7.06,67.0,0.0,16.25,0.17,2026,Interchange
+450,Key Defender,51,Aidan Corr,North Melbourne,North Melbourne,16,-0.62,6.06,5.8,53.81,3.0,12.19,0.0,2026,
+451,Gen. Forward,87,Tom Gross,West Coast,West Coast,4,-0.62,4.95,6.55,52.0,0.0,10.0,0.5,2026,Gen. Forward
+452,Gen. Forward,88,Jack Ison,Carlton,Carlton,8,-0.63,4.95,4.68,51.0,0.0,11.25,0.38,2026,
+453,Key Defender,52,Sandy Brock,West Coast,West Coast,6,-0.63,6.05,5.43,43.0,0.0,8.5,0.0,2026,
+454,Midfielder,120,Blake Acres,Carlton,Carlton,12,-0.66,7.08,6.71,75.92,3.0,20.25,0.25,2026,
+455,Gen. Forward,89,Josaia Delana,Greater Western Sydney,Greater Western Sydney,9,-0.68,4.9,6.32,49.22,2.0,9.56,0.11,2026,
+456,Midfielder,121,Tom Blamires,North Melbourne,North Melbourne,17,-0.7,7.03,7.27,61.41,1.0,17.24,0.18,2026,
+457,Key Defender,53,Toby Pink,North Melbourne,North Melbourne,5,-0.71,5.97,6.9,58.8,1.0,12.2,0.0,2026,
+458,Gen. Forward,90,Jy Farrar,Gold Coast,Gold Coast,3,-0.73,4.85,1.17,24.33,0.0,4.67,0.33,2026,
+459,Gen. Defender,94,Harry Cunningham,Adelaide,Sydney,14,-0.76,5.34,5.6,57.14,0.0,12.57,0.14,2026,
+460,Gen. Forward,91,Archer Day-Wicks,Essendon,Essendon,21,-0.76,4.82,4.93,48.81,0.0,11.14,0.33,2026,
+461,Gen. Forward,92,Jack Dalton,Hawthorn,Hawthorn,5,-0.78,4.8,4.32,52.4,0.0,11.2,0.6,2026,
+462,Gen. Forward,93,Noah Roberts-Thomson,Richmond,Richmond,3,-0.78,4.8,5.2,38.67,0.0,6.0,1.33,2026,
+463,Mid-Forward,26,Mitch Knevitt,Sydney,Geelong,2,-0.79,5.87,7.15,54.0,0.0,10.5,1.0,2026,
+464,Midfielder,122,Hugh Boxshall,St Kilda,St Kilda,10,-0.8,6.94,7.3,63.4,0.0,14.1,0.4,2026,
+465,Midfielder,123,Sam Cumming,Richmond,Richmond,14,-0.8,6.93,7.05,63.29,0.0,15.43,0.57,2026,
+466,Gen. Forward,94,Jasper Alger,Richmond,Richmond,8,-0.81,4.77,5.72,52.5,0.0,8.12,1.62,2026,
+467,Gen. Forward,95,William Hayes,Collingwood,Collingwood,10,-0.82,4.76,5.44,36.8,0.0,6.7,0.8,2026,
+468,Ruck,29,Flynn Riley,Collingwood,Carlton,1,-0.83,7.7,8.4,80.0,0.0,6.0,1.0,2026,
+469,Key Defender,54,Anthony Caminiti,St Kilda,St Kilda,18,-0.83,5.85,5.97,42.17,0.0,7.67,0.44,2026,
+470,Gen. Defender,95,Sam Grlj,Richmond,Richmond,21,-0.85,5.24,5.39,54.14,0.0,14.1,0.1,2026,
+471,Gen. Forward,96,Lachlan Gulbin,Gold Coast,Gold Coast,11,-0.88,4.7,4.72,46.91,0.0,10.82,0.46,2026,
+472,Midfielder,124,Sam Davidson,Western Bulldogs,Western Bulldogs,18,-0.88,6.86,6.87,54.5,0.0,12.56,0.44,2026,
+473,Gen. Defender,96,Liam Stocker,St Kilda,St Kilda,18,-0.88,5.22,5.35,57.11,0.0,14.33,0.0,2026,Gen. Defender
+474,Gen. Forward,97,Matt Hill,Hawthorn,Hawthorn,2,-0.89,4.69,5.7,24.0,0.0,6.5,1.0,2026,
+475,Key Forward,49,Matthew Jefferson,Melbourne,Melbourne,16,-0.9,4.26,5.72,46.88,3.0,7.56,1.12,2026,
+476,Key Defender,55,Kye Annand,Richmond,Richmond,11,-0.91,5.78,5.83,58.27,0.0,11.0,0.0,2026,
+477,Key Defender,56,Harry Edwards,West Coast,West Coast,2,-0.91,5.77,1.7,11.5,0.0,0.5,0.0,2026,
+478,Mid-Forward,27,Cooper Hynes,Western Bulldogs,Western Bulldogs,23,-0.92,5.74,6.29,53.17,0.0,13.91,0.52,2026,
+479,Key Defender,57,Rhett Bazzo,West Coast,West Coast,14,-0.92,5.77,5.99,61.0,0.0,11.71,0.0,2026,
+480,Ruck,30,Alex Van Wyk,Port Adelaide,Port Adelaide,3,-0.92,7.61,8.43,51.67,0.0,9.33,0.0,2026,
+481,Gen. Defender,97,Luke Cleary,Western Bulldogs,Western Bulldogs,2,-0.93,5.16,3.45,23.0,0.0,7.0,0.0,2026,
+482,Midfielder,125,Ewan Mackinlay,Port Adelaide,Port Adelaide,14,-0.93,6.8,7.29,52.93,0.0,11.57,0.43,2026,
+483,Key Defender,58,Campbell Gray,Richmond,Richmond,10,-0.94,5.74,5.18,43.0,0.0,7.0,0.1,2026,
+484,Gen. Forward,98,Jack Hutchinson,West Coast,West Coast,6,-0.95,4.63,4.22,38.17,0.0,6.83,0.5,2026,
+485,Ruck,31,Mitchell Edwards,Geelong,Geelong,20,-0.96,7.57,7.84,55.75,0.0,10.35,0.15,2026,
+486,Gen. Forward,99,Zac Banch,North Melbourne,North Melbourne,8,-0.97,4.61,5.61,50.38,0.0,10.0,0.88,2026,
+487,Gen. Defender,98,Bailey Macdonald,Hawthorn,Hawthorn,14,-0.97,5.12,5.94,52.14,0.0,12.14,0.0,2026,
+488,Gen. Defender,99,Max Michalanney,Adelaide,Adelaide,25,-0.97,5.12,4.6,61.48,0.0,14.0,0.0,2026,
+489,Key Forward,50,Jay Polkinghorne,Geelong,Geelong,8,-0.98,4.18,5.3,48.38,0.0,7.75,1.75,2026,
+490,Key Forward,51,Cooper Duff-Tytler,West Coast,West Coast,16,-0.98,4.18,4.5,49.69,0.0,8.94,0.25,2026,
+491,Key Defender,59,Jordan Ridley,Geelong,Essendon,7,-0.98,5.7,4.54,52.0,0.0,13.86,0.0,2026,
+492,Gen. Forward,100,Dylan Patterson,Gold Coast,Gold Coast,5,-0.99,4.59,4.84,35.6,0.0,7.2,0.6,2026,
+493,Gen. Defender,100,Brandon Walker,Fremantle,Fremantle,2,-0.99,5.1,7.3,48.0,0.0,11.0,0.0,2026,
+494,Key Forward,52,Max Ramsden,St Kilda,Hawthorn,2,-1.02,4.14,3.75,40.5,0.0,9.5,0.5,2026,
+495,Gen. Forward,101,Oliver Greeves,Hawthorn,Hawthorn,4,-1.03,4.55,4.18,44.0,0.0,12.25,0.25,2026,
+496,Key Forward,53,Jack Whitlock,Port Adelaide,Port Adelaide,23,-1.03,4.12,4.19,50.56,1.0,8.65,1.04,2026,
+497,Gen. Forward,102,Tom Burton,Richmond,Richmond,5,-1.04,4.54,4.48,39.4,0.0,10.6,0.0,2026,
+498,Key Defender,60,Darcy Gardiner,Brisbane,Brisbane,16,-1.06,5.62,5.66,46.38,3.0,9.5,0.0,2026,
+499,Gen. Defender,101,Zak Johnson,Essendon,Essendon,7,-1.06,5.03,4.8,52.29,0.0,16.0,0.0,2026,
+500,Gen. Forward,103,Laitham Vandermeer,Western Bulldogs,Western Bulldogs,2,-1.07,4.51,0.6,32.5,0.0,12.0,0.5,2026,
+501,Gen. Forward,104,Jayden Nguyen,Essendon,Essendon,5,-1.07,4.51,6.18,42.6,0.0,11.6,0.0,2026,
+502,Gen. Defender,102,James Leake,Greater Western Sydney,Greater Western Sydney,5,-1.08,5.01,6.32,53.6,0.0,13.0,0.0,2026,
+503,Gen. Defender,103,Noah Answerth,Brisbane,Brisbane,16,-1.1,4.99,4.61,50.38,0.0,11.81,0.0,2026,Gen. Defender
+504,Key Defender,61,Jordon Butts,Western Bulldogs,Adelaide,9,-1.1,5.58,6.1,53.44,4.0,11.22,0.11,2026,
+505,Ruck,32,Liam Reidy,Carlton,Carlton,4,-1.1,7.42,9.18,64.25,0.0,10.5,0.0,2026,
+506,Gen. Forward,105,Liam Henry,St Kilda,St Kilda,8,-1.1,4.48,4.11,44.38,0.0,10.25,0.88,2026,
+507,Gen. Defender,104,Lachie Jaques,Western Bulldogs,Western Bulldogs,10,-1.13,4.97,4.91,56.2,1.0,14.7,0.0,2026,
+508,Gen. Forward,106,Malakai Champion,West Coast,West Coast,8,-1.13,4.45,5.31,38.38,0.0,7.38,0.5,2026,
+509,Gen. Defender,105,Jaxon Artemis,Essendon,Essendon,6,-1.16,4.93,5.15,51.33,0.0,13.0,0.0,2026,
+510,Gen. Defender,106,Tobie Travaglia,St Kilda,St Kilda,7,-1.17,4.93,6.0,49.86,0.0,13.71,0.0,2026,
+511,Midfielder,126,Campbell Chesser,Carlton,Carlton,3,-1.18,6.56,4.83,62.67,0.0,15.33,0.0,2026,
+512,Gen. Defender,107,Riley Hardeman,North Melbourne,North Melbourne,7,-1.18,4.92,4.59,46.86,0.0,13.29,0.14,2026,
+513,Mid-Forward,28,Jeremy Sharp,Fremantle,Fremantle,2,-1.18,5.48,6.35,55.0,0.0,12.0,1.0,2026,
+514,Key Defender,62,Ben McKay,Essendon,Essendon,15,-1.18,5.5,5.64,49.0,0.0,9.27,0.4,2026,
+515,Ruck,33,Oscar Steene,Collingwood,Collingwood,8,-1.18,7.35,7.76,49.88,0.0,8.38,0.5,2026,
+516,Gen. Defender,108,Brandon Starcevich,West Coast,West Coast,11,-1.18,4.91,4.96,49.46,1.0,11.91,0.09,2026,
+517,Midfielder,127,Oliver Hollands,Carlton,Carlton,14,-1.18,6.55,5.58,70.29,1.0,16.86,0.29,2026,
+518,Gen. Forward,107,Zane Duursma,Melbourne,North Melbourne,15,-1.2,4.38,4.77,39.93,0.0,6.6,1.0,2026,
+519,Gen. Forward,108,Tom Cochrane,Port Adelaide,Port Adelaide,3,-1.24,4.34,4.93,30.67,0.0,7.33,0.67,2026,
+520,Gen. Forward,109,Mitchell Zadow,Port Adelaide,Port Adelaide,9,-1.24,4.34,4.33,37.33,0.0,6.0,0.89,2026,
+521,Mid-Forward,29,Paddy Cross,Melbourne,Melbourne,11,-1.25,5.4,5.6,46.91,0.0,7.91,0.55,2026,
+522,Gen. Forward,110,Dan Butler,St Kilda,St Kilda,10,-1.26,4.32,4.22,40.1,0.0,9.8,0.6,2026,
+523,Gen. Defender,109,Josh Goater,Hawthorn,North Melbourne,6,-1.28,4.81,4.68,55.17,0.0,15.33,0.0,2026,
+524,Mid-Forward,30,Finn Maginness,Western Bulldogs,Hawthorn,6,-1.29,5.36,6.38,50.83,0.0,13.67,0.33,2026,
+525,Key Forward,54,Charlie West,Collingwood,Collingwood,9,-1.3,3.86,5.34,35.33,0.0,7.44,1.0,2026,
+526,Key Forward,55,Calsher Dear,Hawthorn,Hawthorn,5,-1.33,3.83,3.74,53.4,0.0,9.0,0.8,2026,
+527,Ruck,34,Leek Aleer,Greater Western Sydney,Greater Western Sydney,7,-1.34,7.18,7.64,57.57,0.0,8.71,0.29,2026,
+528,Gen. Defender,110,Xavier Taylor,Melbourne,Melbourne,3,-1.36,4.73,5.37,37.0,0.0,7.0,0.0,2026,
+529,Gen. Defender,111,Harrison Jones,Essendon,Essendon,7,-1.36,4.73,5.11,43.86,0.0,8.71,0.29,2026,
+530,Key Forward,56,Archer Reid,West Coast,West Coast,6,-1.36,3.79,4.75,37.33,0.0,6.0,0.5,2026,
+531,Gen. Defender,112,Shadeau Brain,Brisbane,Brisbane,2,-1.37,4.72,4.45,54.5,0.0,14.5,0.0,2026,
+532,Midfielder,128,Beau Addinsall,Gold Coast,Gold Coast,9,-1.42,6.32,6.44,55.33,0.0,17.11,0.22,2026,
+533,Gen. Forward,111,Xavier Bamert,Port Adelaide,Port Adelaide,10,-1.43,4.15,3.43,46.6,0.0,10.5,0.6,2026,
+534,Midfielder,129,Charlie Banfield,St Kilda,St Kilda,3,-1.43,6.3,6.5,54.33,0.0,9.67,0.33,2026,
+535,Gen. Defender,113,Hugh Bond,Adelaide,Adelaide,7,-1.43,4.66,4.26,54.0,0.0,11.0,0.0,2026,
+536,Midfielder,130,Jack Ough,Greater Western Sydney,Greater Western Sydney,5,-1.45,6.28,6.9,46.0,0.0,11.6,0.2,2026,
+537,Gen. Forward,112,Tobyn Murray,Fremantle,Fremantle,1,-1.46,4.12,0.0,52.0,0.0,13.0,1.0,2026,
+538,Ruck,35,Vigo Visentini,Essendon,Essendon,3,-1.47,7.06,6.63,74.67,0.0,15.33,0.33,2026,
+539,Ruck,36,Sean Darcy,Fremantle,Fremantle,7,-1.5,7.03,5.73,47.71,0.0,7.14,0.29,2026,
+540,Gen. Forward,113,Rhys Unwin,Essendon,Essendon,4,-1.57,4.01,4.85,44.5,0.0,7.5,0.25,2026,
+541,Midfielder,131,Oliver Francou,West Coast,West Coast,4,-1.59,6.15,5.1,71.5,0.0,17.75,0.0,2026,
+542,Midfielder,132,Charlie Edwards,Adelaide,Adelaide,2,-1.59,6.14,6.25,47.5,0.0,15.0,0.0,2026,
+543,Gen. Defender,114,Liam O'Connell,St Kilda,St Kilda,13,-1.63,4.46,4.58,49.08,0.0,10.69,0.0,2026,
+544,Mid-Forward,31,Elijah Hewett,West Coast,West Coast,6,-1.65,5.01,2.62,45.67,0.0,11.5,0.0,2026,
+545,Key Defender,63,Brandon Zerk-Thatcher,Port Adelaide,Port Adelaide,4,-1.65,5.03,3.62,37.25,0.0,7.25,0.0,2026,
+546,Key Defender,64,Zane Zakostelsky,Brisbane,Brisbane,3,-1.67,5.01,5.23,49.0,0.0,7.33,0.33,2026,
+547,Mid-Forward,32,Sam Butler,Gold Coast,Hawthorn,8,-1.69,4.97,4.56,50.88,0.0,12.12,0.5,2026,
+548,Mid-Forward,33,Angus Clarke,Essendon,Essendon,6,-1.71,4.94,3.82,51.5,0.0,10.33,0.67,2026,
+549,Gen. Defender,115,Alix Tauru,St Kilda,St Kilda,9,-1.72,4.37,4.02,38.22,0.0,8.0,0.44,2026,
+550,Gen. Forward,114,Jacob Newton,West Coast,West Coast,3,-1.75,3.83,4.13,27.67,0.0,7.0,0.33,2026,
+551,Gen. Defender,116,Toby McMullin,Greater Western Sydney,Greater Western Sydney,8,-1.78,4.32,4.61,38.25,0.0,10.75,0.0,2026,
+552,Key Forward,57,Jordan Croft,Western Bulldogs,Western Bulldogs,17,-1.79,3.37,3.26,36.35,0.0,7.94,0.76,2026,
+553,Key Defender,65,Oscar Adams,Gold Coast,Gold Coast,13,-1.81,4.87,5.43,45.23,0.0,9.92,0.0,2026,
+554,Key Forward,58,Isaac Keeler,Port Adelaide,St Kilda,2,-1.81,3.35,3.45,39.5,0.0,10.5,0.5,2026,
+555,Key Forward,59,Finnbar Maley,Adelaide,Adelaide,6,-1.83,3.33,4.43,41.33,0.0,6.83,0.67,2026,
+556,Gen. Defender,117,Wil Parker,Carlton,Collingwood,5,-1.85,4.25,4.88,42.4,0.0,11.0,0.0,2026,
+557,Key Forward,60,Ethan Read,Gold Coast,Gold Coast,15,-1.85,3.31,3.39,42.33,2.0,9.93,0.8,2026,
+558,Ruck,37,Taylor Goad,North Melbourne,North Melbourne,2,-1.86,6.66,5.25,43.5,0.0,3.5,0.0,2026,
+559,Key Defender,66,Darragh Joyce,North Melbourne,Brisbane,3,-1.88,4.81,4.37,54.0,0.0,10.0,0.0,2026,
+560,Key Forward,61,Jonty Faull,Richmond,Richmond,10,-1.89,3.27,4.26,35.0,0.0,6.9,0.7,2026,
+561,Midfielder,133,Hamish Davis,West Coast,West Coast,21,-1.91,5.82,5.85,54.57,0.0,13.76,0.1,2026,
+562,Gen. Defender,118,Angus Hastie,St Kilda,St Kilda,7,-1.92,4.18,4.29,45.0,0.0,11.29,0.0,2026,
+563,Midfielder,134,Zeke Uwland,Gold Coast,Gold Coast,17,-1.93,5.81,5.7,53.59,4.0,15.41,0.41,2026,
+564,Midfielder,135,Bo Allan,West Coast,West Coast,19,-1.98,5.75,6.35,54.68,0.0,13.0,0.26,2026,
+565,Gen. Forward,115,Lachy Dovaston,North Melbourne,North Melbourne,6,-1.99,3.59,2.47,38.5,0.0,8.17,0.5,2026,
+566,Midfielder,136,Judson Clarke,Richmond,Richmond,3,-1.99,5.74,5.37,43.33,0.0,11.67,0.0,2026,
+567,Key Defender,67,Charlie Ballard,Gold Coast,Gold Coast,11,-2.04,4.64,4.28,45.36,0.0,8.73,0.0,2026,
+568,Gen. Defender,119,Balyn O'Brien,Port Adelaide,Port Adelaide,6,-2.05,4.04,4.23,29.33,0.0,7.0,0.0,2026,
+569,Ruck,38,Dante Visentini,Port Adelaide,Port Adelaide,15,-2.06,6.47,6.42,53.0,0.0,6.87,0.4,2026,
+570,Key Defender,68,Josh Gibcus,Richmond,Richmond,1,-2.06,4.63,2.6,56.0,0.0,9.0,0.0,2026,
+571,Mid-Forward,34,Jack Watkins,Port Adelaide,Port Adelaide,11,-2.09,4.56,4.24,44.09,0.0,13.54,0.27,2026,
+572,Ruck,39,Max Heath,Melbourne,Melbourne,7,-2.13,6.39,7.24,51.43,0.0,6.57,0.29,2026,
+573,Gen. Forward,116,Riley Hamilton,Greater Western Sydney,Greater Western Sydney,8,-2.15,3.43,2.51,36.88,0.0,8.88,0.62,2026,
+574,Midfielder,137,Deven Robertson,West Coast,West Coast,4,-2.18,5.56,9.62,84.5,0.0,18.5,0.0,2026,
+575,Key Defender,69,Harrison Ramm,Port Adelaide,Port Adelaide,6,-2.2,4.48,4.73,34.0,0.0,5.33,0.0,2026,
+576,Midfielder,138,Sam Marshall,St Kilda,Brisbane,2,-2.25,5.49,5.95,63.5,0.0,16.5,0.0,2026,
+577,Midfielder,139,Daniel Annable,Brisbane,Brisbane,3,-2.3,5.43,4.87,35.33,0.0,9.67,0.33,2026,
+578,Gen. Defender,120,Harrison Oliver,Greater Western Sydney,Greater Western Sydney,5,-2.3,3.79,3.04,39.0,0.0,10.0,0.2,2026,
+579,Key Defender,70,Lukas Cooke,Melbourne,Melbourne,2,-2.42,4.27,2.75,43.5,0.0,8.0,0.0,2026,
+580,Gen. Defender,121,Bodie Ryan,Melbourne,Hawthorn,5,-2.42,3.68,2.8,38.2,0.0,10.2,0.0,2026,
+581,Mid-Forward,35,Cameron Nairn,Hawthorn,Hawthorn,4,-2.51,4.15,2.65,42.25,0.0,13.0,0.0,2026,
+582,Gen. Forward,117,Will McLachlan,Melbourne,Brisbane,1,-2.55,3.03,-0.9,28.0,0.0,4.0,1.0,2026,
+583,Key Forward,62,Jack Buller,Collingwood,Collingwood,10,-2.57,2.59,1.35,34.9,0.0,8.0,0.7,2026,
+584,Midfielder,140,Max Kondogiannis,Essendon,Essendon,12,-2.59,5.14,5.16,41.08,0.0,10.17,0.08,2026,
+585,Midfielder,141,Ben Jepson,Gold Coast,Gold Coast,5,-2.61,5.12,4.32,45.2,0.0,10.6,0.0,2026,
+586,Midfielder,142,James Tunstill,Brisbane,Brisbane,11,-2.63,5.11,5.2,49.0,0.0,12.91,0.18,2026,
+587,Ruck,40,Toby Murray,Adelaide,Adelaide,13,-2.63,5.89,5.44,45.92,0.0,6.23,0.69,2026,
+588,Key Defender,71,Liam Puncher,Collingwood,Collingwood,8,-2.64,4.04,3.71,32.25,0.0,5.88,0.0,2026,
+589,Gen. Defender,122,Lachlan Carmichael,Western Bulldogs,Western Bulldogs,2,-2.68,3.41,1.0,18.0,0.0,5.5,0.0,2026,
+590,Midfielder,143,Jacob Wehr,Port Adelaide,Port Adelaide,17,-2.72,5.02,4.48,47.12,0.0,12.82,0.06,2026,
+591,Key Forward,63,Archie Ludowyke,Adelaide,Adelaide,2,-2.73,2.43,3.1,40.0,0.0,6.5,0.5,2026,
+592,Gen. Defender,123,Luke Trainor,Richmond,Richmond,11,-2.73,3.36,1.74,50.09,0.0,13.54,0.0,2026,
+593,Midfielder,144,Jai Murray,Gold Coast,Gold Coast,9,-2.88,4.85,3.89,50.78,0.0,13.89,0.0,2026,
+594,Gen. Forward,118,Oliver Hannaford,Greater Western Sydney,Greater Western Sydney,5,-2.95,2.63,0.6,28.2,0.0,9.2,0.4,2026,
+595,Key Forward,64,Harry Armstrong,Richmond,Richmond,4,-3.0,2.15,1.82,16.0,0.0,3.25,0.25,2026,
+596,Mid-Forward,36,William McCabe,Hawthorn,Hawthorn,4,-3.05,3.61,1.82,31.75,0.0,8.75,0.5,2026,
+597,Ruck,41,Mason Cox,Fremantle,Fremantle,20,-3.12,5.4,5.08,47.05,0.0,6.45,0.35,2026,
+598,Key Forward,65,Luker Kentfield,Melbourne,Melbourne,3,-3.13,2.03,1.93,32.33,0.0,4.67,0.33,2026,
+599,Key Forward,66,Jamarra Ugle-Hagan,Gold Coast,Gold Coast,3,-3.47,1.69,1.27,26.0,0.0,5.67,1.33,2026,
+600,Key Forward,67,Matt Whitlock,North Melbourne,North Melbourne,3,-3.47,1.69,0.37,27.67,0.0,6.33,0.67,2026,
+601,Key Forward,68,Cody Curtin,Brisbane,Brisbane,4,-3.49,1.67,1.12,29.75,0.0,6.5,0.5,2026,
+602,Ruck,42,Samson Ryan,North Melbourne,Richmond,6,-3.54,4.99,3.45,43.67,0.0,7.17,0.33,2026,
+603,Key Forward,69,Max King,St Kilda,St Kilda,1,-3.57,1.58,0.6,5.0,0.0,2.0,0.0,2026,
+604,Ruck,43,Hudson O'Keeffe,Western Bulldogs,Carlton,3,-3.7,4.83,2.5,29.67,0.0,5.67,0.0,2026,
+605,Ruck,44,Wil Dawson,North Melbourne,North Melbourne,10,-3.9,4.62,2.97,36.0,0.0,5.8,0.0,2026,
+606,Key Forward,70,Caleb Lewis,Gold Coast,Gold Coast,2,-4.03,1.13,-0.5,12.5,0.0,2.5,0.0,2026,
+607,Ruck,45,Louis Emmett,Western Bulldogs,Western Bulldogs,7,-4.96,3.57,0.97,27.0,0.0,5.43,0.0,2026,
+608,Key Forward,71,Aidan Schubert,Gold Coast,Hawthorn,1,-5.3,-0.14,-12.0,24.0,0.0,9.0,0.0,2026,
+,Midfielder,,Tom Green,Greater Western Sydney,,0,7.0,14.74,,,,,,estimate,Midfielder
+,Mid-Forward,,Nic Martin,Essendon,,0,4.17,10.82,,,,,,estimate,Midfielder
+,Gen. Forward,,Darcy Jones,Greater Western Sydney,,0,4.02,9.6,,,,,,estimate,Gen. Forward
+,Gen. Forward,,Sam Powell-Pepper,Port Adelaide,,0,2.23,7.81,,,,,,estimate,Gen. Forward
+,Midfielder,,Josh Kelly,Greater Western Sydney,,0,1.5,9.23,,,,,,estimate,Interchange
+,Gen. Forward,,Jesse Motlop,Carlton,,0,1.19,6.77,,,,,,estimate,Interchange
+,Key Defender,,Jack Payne,Brisbane,,0,0.23,6.91,,,,,,estimate,Interchange
+,Midfielder,,Riley Garcia,Western Bulldogs,,0,-0.63,7.11,,,,,,estimate,
+,Gen. Defender,,Tyrell Dewar,West Coast,,0,-1.03,5.07,,,,,,estimate,
+,Key Defender,,Harry O'Farrell,Carlton,,0,-1.05,5.63,,,,,,estimate,
+,Gen. Defender,,Josh Sinn,Port Adelaide,,0,-1.12,4.97,,,,,,estimate,
+,Gen. Defender,,Lewis Hayes,Essendon,,0,-1.19,4.9,,,,,,estimate,
+,Key Defender,,Liam Jones,Gold Coast,,0,-1.24,5.44,,,,,,estimate,
+,Gen. Defender,,Lucca Grego,West Coast,,0,-1.41,4.68,,,,,,estimate,
+,Key Defender,,Joshua Draper,Fremantle,,0,-1.5,5.18,,,,,,estimate,
+,Ruck,,Henry Smith,Brisbane,,0,-1.58,6.94,,,,,,estimate,
+,Gen. Defender,,Jackson Archer,North Melbourne,,0,-1.69,4.4,,,,,,estimate,
+,Gen. Forward,,Noah Long,West Coast,,0,-1.7,3.88,,,,,,estimate,
+,Key Defender,,Jed Adams,Melbourne,,0,-1.74,4.94,,,,,,estimate,
+,Gen. Defender,,Cooper Simpson,Fremantle,,0,-1.89,4.2,,,,,,estimate,
+,Key Forward,,Tom Sims,Richmond,,0,-1.96,3.2,,,,,,estimate,
+,Gen. Defender,,Lance Collard,St Kilda,,0,-1.97,4.13,,,,,,estimate,
+,Key Defender,,Tom Doedee,Brisbane,,0,-2.1,4.59,,,,,,estimate,
+,Key Defender,,Reef McInnes,Collingwood,,0,-2.16,4.52,,,,,,estimate,
+,Key Forward,,Kallan Dawson,Greater Western Sydney,,0,-2.54,2.62,,,,,,estimate,
+,Ruck,,Alex Dodson,St Kilda,,0,-2.83,5.7,,,,,,estimate,
+,Midfielder,,Sid Draper,Adelaide,,0,-4.23,3.5,,,,,,estimate,
+,Mid-Forward,,Adam Sweid,Fremantle,,0,,,,,,,,unrated,
+,Key Forward,,Aidan McCartney,North Melbourne,,0,,,,,,,,unrated,
+,Ruck,,Aiden Riddle,Fremantle,,0,,,,,,,,unrated,
+,Midfielder,,Albert Macgowan,Hawthorn,,0,,,,,,,,unrated,
+,Ruck,,Alex Condon,Collingwood,,0,,,,,,,,unrated,
+,Ruck,,Alex Mirkov,Greater Western Sydney,,0,,,,,,,,unrated,
+,Midfielder,,Andrio Sousa,Greater Western Sydney,,0,,,,,,,,unrated,
+,Gen. Forward,,Anthony Long,Geelong,,0,,,,,,,,unrated,
+,Gen. Forward,,Archie Elliott,Essendon,,0,,,,,,,,unrated,
+,Midfielder,,Archie Spencer,Brisbane,,0,,,,,,,,unrated,
+,Midfielder,,Archie Van Dyk,Brisbane,,0,,,,,,,,unrated,
+,Gen. Forward,,Arki Butler,Richmond,,0,,,,,,,,unrated,
+,Gen. Defender,,Avery Thomas,Gold Coast,,0,,,,,,,,unrated,
+,Gen. Defender,,Ben Forster,Melbourne,,0,,,,,,,,unrated,
+,Gen. Forward,,Ben Murphy,Brisbane,,0,,,,,,,,unrated,
+,Ruck,,Benji van Rooyen,Hawthorn,,0,,,,,,,,unrated,
+,Midfielder,,Blake Justice,Essendon,,0,,,,,,,,unrated,
+,Key Defender,,Blake Thredgold,North Melbourne,,0,,,,,,,,unrated,
+,Ruck,,Boston Dowling,Essendon,,0,,,,,,,,unrated,
+,Key Forward,,Brady Wright,Sydney,,0,,,,,,,,unrated,
+,Ruck,,Caleb May,Western Bulldogs,,0,,,,,,,,unrated,
+,Gen. Forward,,Cameron Maynard,Richmond,,0,,,,,,,,unrated,
+,Gen. Defender,,Caylen Murray,Sydney,,0,,,,,,,,unrated,
+,Key Forward,,Charlie Nicholls,Fremantle,,0,,,,,,,,unrated,
+,Midfielder,,Charlie Robbins,Geelong,,0,,,,,,,,unrated,
+,Gen. Defender,,Cillian Bourke,Essendon,,0,,,,,,,,unrated,
+,Gen. Defender,,Cillian Burke,Geelong,,0,,,,,,,,unrated,
+,Key Defender,,Clancy Snell,Port Adelaide,,0,,,,,,,,unrated,
+,Key Defender,,Cody Lee,West Coast,,0,,,,,,,,unrated,
+,Mid-Forward,,Cody Templeton,Adelaide,,0,,,,,,,,unrated,
+,Midfielder,,Cody Walker,Carlton,,0,,,,,,,,unrated,
+,Midfielder,,Cooper Craig-Peters,Western Bulldogs,,0,,,,,,,,unrated,
+,Midfielder,,Cooper Hodge,Hawthorn,,0,,,,,,,,unrated,
+,Gen. Forward,,Dominic Bedendo,Fremantle,,0,,,,,,,,unrated,
+,Key Defender,,Dougie Cochrane,Port Adelaide,,0,,,,,,,,unrated,
+,Gen. Defender,,Eamonn Armstrong,St Kilda,,0,,,,,,,,unrated,
+,Key Forward,,Elliott Himmelberg,Gold Coast,,0,,,,,,,,unrated,
+,Midfielder,,Ethan Drever,Essendon,,0,,,,,,,,unrated,
+,Ruck,,Ethan Herbert,Carlton,,0,,,,,,,,unrated,
+,Midfielder,,Ethan Matthews,Greater Western Sydney,,0,,,,,,,,unrated,
+,Gen. Defender,,Evan Boyle,Richmond,,0,,,,,,,,unrated,
+,Gen. Defender,,Finbarr Roarty,Collingwood,,0,,,,,,,,unrated,
+,Midfielder,,Finlay Macrae,West Coast,,0,,,,,,,,unrated,
+,Midfielder,,Finlay Yeo,Fremantle,,0,,,,,,,,unrated,
+,Gen. Defender,,Finn Davis,Greater Western Sydney,,0,,,,,,,,unrated,
+,Gen. Defender,,Fred Rodriguez,West Coast,,0,,,,,,,,unrated,
+,Gen. Forward,,Gabe Patterson,Port Adelaide,,0,,,,,,,,unrated,
+,Gen. Forward,,George Dimer,Fremantle,,0,,,,,,,,unrated,
+,Midfielder,,George Gale,North Melbourne,,0,,,,,,,,unrated,
+,Gen. Defender,,Gus Kennedy,Collingwood,,0,,,,,,,,unrated,
+,Mid-Forward,,Gus Teixeira,St Kilda,,0,,,,,,,,unrated,
+,Midfielder,,Gus White,Port Adelaide,,0,,,,,,,,unrated,
+,Midfielder,,Harley Barker,Geelong,,0,,,,,,,,unrated,
+,Gen. Forward,,Harper Banfield,West Coast,,0,,,,,,,,unrated,
+,Midfielder,,Harry DeMattia,Collingwood,,0,,,,,,,,unrated,
+,Key Defender,,Harry Franz,Richmond,,0,,,,,,,,unrated,
+,Ruck,,Harry Van Hattum,Richmond,,0,,,,,,,,unrated,
+,Key Forward,,Harvey Spawton-Guy,Carlton,,0,,,,,,,,unrated,
+,Mid-Forward,,Harvie Cooke,Essendon,,0,,,,,,,,unrated,
+,Midfielder,,Heath Mellody,West Coast,,0,,,,,,,,unrated,
+,Key Defender,,Hugh Davies,Fremantle,,0,,,,,,,,unrated,
+,Gen. Defender,,Hugo Mikunda,North Melbourne,,0,,,,,,,,unrated,
+,Midfielder,,Hunter Holmes,Geelong,,0,,,,,,,,unrated,
+,Key Defender,,Indy Cotton,Adelaide,,0,,,,,,,,unrated,
+,Key Forward,,Jack Pickett,Essendon,,0,,,,,,,,unrated,
+,Mid-Forward,,Jack Riding,Western Bulldogs,,0,,,,,,,,unrated,
+,Midfielder,,Jackson Phillips,Brisbane,,0,,,,,,,,unrated,
+,Midfielder,,Jackson Watkins,Carlton,,0,,,,,,,,unrated,
+,Key Defender,,Jacob Marron,Greater Western Sydney,,0,,,,,,,,unrated,
+,Key Forward,,Jacob Molier,Geelong,,0,,,,,,,,unrated,
+,Ruck,,Jai Leach,Carlton,,0,,,,,,,,unrated,
+,Gen. Forward,,Jai Saxena,Collingwood,,0,,,,,,,,unrated,
+,Gen. Defender,,Jake Eime,Greater Western Sydney,,0,,,,,,,,unrated,
+,Gen. Defender,,Jake Medved,Fremantle,,0,,,,,,,,unrated,
+,Key Defender,,Jake Miles-Wrency,West Coast,,0,,,,,,,,unrated,
+,Key Defender,,Jake Soutar,West Coast,,0,,,,,,,,unrated,
+,Key Defender,,James Barrat,St Kilda,,0,,,,,,,,unrated,
+,Midfielder,,James Bell,Greater Western Sydney,,0,,,,,,,,unrated,
+,Midfielder,,Jaren Carr,Fremantle,,0,,,,,,,,unrated,
+,Gen. Forward,,Jesse Mellor,Geelong,,0,,,,,,,,unrated,
+,Gen. Forward,,Jevan Phillipou,Sydney,,0,,,,,,,,unrated,
+,Ruck,,Joe Pike,Geelong,,0,,,,,,,,unrated,
+,Midfielder,,Jordan Knapp,Collingwood,,0,,,,,,,,unrated,
+,Midfielder,,Josh Smillie,Richmond,,0,,,,,,,,unrated,
+,Ruck,,Joshua Edwards,Brisbane,,0,,,,,,,,unrated,
+,Gen. Defender,,Kai Parker,Brisbane,,0,,,,,,,,unrated,
+,Midfielder,,Kaie Sullivan,Melbourne,,0,,,,,,,,unrated,
+,Key Forward,,Kane Johnston,Fremantle,,0,,,,,,,,unrated,
+,Gen. Forward,,Keenan Boi,Hawthorn,,0,,,,,,,,unrated,
+,Gen. Forward,,Khaled El-Souki,Western Bulldogs,,0,,,,,,,,unrated,
+,Gen. Defender,,Kobe McDonald,St Kilda,,0,,,,,,,,unrated,
+,Gen. Forward,,Kobe Williams,Adelaide,,0,,,,,,,,unrated,
+,Mid-Forward,,Koby Coulson,Gold Coast,,0,,,,,,,,unrated,
+,Gen. Forward,,Koby Evans,Brisbane,,0,,,,,,,,unrated,
+,Key Forward,,Koby LeCras,Collingwood,,0,,,,,,,,unrated,
+,Midfielder,,Kodah Edwards,Brisbane,,0,,,,,,,,unrated,
+,Midfielder,,Kye Fincher,St Kilda,,0,,,,,,,,unrated,
+,Midfielder,,Lachlan Hicks,Geelong,,0,,,,,,,,unrated,
+,Key Defender,,Lachy Brewer,North Melbourne,,0,,,,,,,,unrated,
+,Gen. Defender,,Lennox Hofmann,Geelong,,0,,,,,,,,unrated,
+,Midfielder,,Leo Steed,Gold Coast,,0,,,,,,,,unrated,
+,Gen. Forward,,Leon Kickett,Fremantle,,0,,,,,,,,unrated,
+,Ruck,,Lewis Houndsome,St Kilda,,0,,,,,,,,unrated,
+,Key Forward,,Liam Hetherton,Sydney,,0,,,,,,,,unrated,
+,Gen. Defender,,Lochie Burrows,Melbourne,,0,,,,,,,,unrated,
+,Ruck,,Logan Smith,Greater Western Sydney,,0,,,,,,,,unrated,
+,Key Defender,,Luke Lloyd,Brisbane,,0,,,,,,,,unrated,
+,Gen. Forward,,Marcus Prasad,Carlton,,0,,,,,,,,unrated,
+,Key Defender,,Mason McGroder,Sydney,,0,,,,,,,,unrated,
+,Key Defender,,Matthew LeRay,Hawthorn,,0,,,,,,,,unrated,
+,Midfielder,,Max Downes,Geelong,,0,,,,,,,,unrated,
+,Key Forward,,Max King,Sydney,,0,,,,,,,,unrated,
+,Ruck,,Max Knobel,Gold Coast,,0,,,,,,,,unrated,
+,Ruck,,Max Mapley,Melbourne,,0,,,,,,,,unrated,
+,Key Defender,,Mitchell Harris,Melbourne,,0,,,,,,,,unrated,
+,Gen. Forward,,Mitchell Marsh,Adelaide,,0,,,,,,,,unrated,
+,Key Defender,,Nathan Kreuger,Essendon,,0,,,,,,,,unrated,
+,Gen. Forward,,Nathan Wardius,Greater Western Sydney,,0,,,,,,,,unrated,
+,Gen. Defender,,Ned Bowman,Sydney,,0,,,,,,,,unrated,
+,Midfielder,,Nicholas Driscoll,Geelong,,0,,,,,,,,unrated,
+,Gen. Defender,,Noah Byrne,Brisbane,,0,,,,,,,,unrated,
+,Gen. Defender,,Noah Chamberlain,Sydney,,0,,,,,,,,unrated,
+,Midfielder,,Noah Williams,Richmond,,0,,,,,,,,unrated,
+,Gen. Forward,,Oliver Griffin,North Melbourne,,0,,,,,,,,unrated,
+,Key Defender,,Ollie Purcell,Hawthorn,,0,,,,,,,,unrated,
+,Key Defender,,Oscar Berry,Melbourne,,0,,,,,,,,unrated,
+,Gen. Defender,,Oskar Taylor,Greater Western Sydney,,0,,,,,,,,unrated,
+,Ruck,,Patrick Carr,Richmond,,0,,,,,,,,unrated,
+,Key Defender,,Patrick Snell,Sydney,,0,,,,,,,,unrated,
+,Midfielder,,Reece Torrent,Brisbane,,0,,,,,,,,unrated,
+,Key Defender,,Riak Andrew,Sydney,,0,,,,,,,,unrated,
+,Gen. Defender,,Ricky Mentha,Melbourne,,0,,,,,,,,unrated,
+,Gen. Forward,,River Stevens,North Melbourne,,0,,,,,,,,unrated,
+,Gen. Defender,,Rob Monahan,Carlton,,0,,,,,,,,unrated,
+,Mid-Forward,,Sam Allen,West Coast,,0,,,,,,,,unrated,
+,Gen. Defender,,Sam Devers,Western Bulldogs,,0,,,,,,,,unrated,
+,Key Forward,,Sam Gayfer,Collingwood,,0,,,,,,,,unrated,
+,Gen. Defender,,Sam Tassone,Adelaide,,0,,,,,,,,unrated,
+,Key Forward,,Seb Marsic,North Melbourne,,0,,,,,,,,unrated,
+,Gen. Forward,,Sonny Smiler,Collingwood,,0,,,,,,,,unrated,
+,Midfielder,,Tai Hayes,Brisbane,,0,,,,,,,,unrated,
+,Gen. Defender,,Tew Jiath,Collingwood,,0,,,,,,,,unrated,
+,Gen. Forward,,Thomas Matthews,Melbourne,,0,,,,,,,,unrated,
+,Ruck,,Toby Conway,Geelong,,0,,,,,,,,unrated,
+,Midfielder,,Toby Krasna,Adelaide,,0,,,,,,,,unrated,
+,Midfielder,,Toby Whan,Fremantle,,0,,,,,,,,unrated,
+,Midfielder,,Tyan Prindable,Collingwood,,0,,,,,,,,unrated,
+,Gen. Forward,,Tylah Williams,West Coast,,0,,,,,,,,unrated,
+,Key Defender,,Tyler Sellers,Essendon,,0,,,,,,,,unrated,
+,Key Defender,,Tyson Bradley,St Kilda,,0,,,,,,,,unrated,
+,Gen. Defender,,Wil Antrobus,Port Adelaide,,0,,,,,,,,unrated,
+,Key Forward,,Wil Malady,Port Adelaide,,0,,,,,,,,unrated,
+,Key Forward,,Will Darcy,Western Bulldogs,,0,,,,,,,,unrated,
+,Key Defender,,Xavier Ladbrook,Adelaide,,0,,,,,,,,unrated,
+,Key Forward,,Zac McCarthy,Collingwood,,0,,,,,,,,unrated,
+,Gen. Forward,,Zach Stevens,Geelong,,0,,,,,,,,unrated,
+,Midfielder,,Zak Evans,Gold Coast,,0,,,,,,,,unrated,

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AFL 2026 player and team rankings</title>
+<style>
+:root{--bg:#f6f5f2;--surface:#fcfcfb;--line:#e3e1db;--text:#0b0b0b;--text2:#52514e;--accent:#2a78d6;--neg:#eb6834;--soft:#f0efeb}
+@media(prefers-color-scheme:dark){:root{--bg:#121211;--surface:#1a1a19;--line:#2f2f2c;--text:#f0efec;--text2:#c3c2b7;--accent:#3987e5;--neg:#d95926;--soft:#232321}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:28px 16px 60px}h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:34px 0 4px}
+p{color:var(--text2);margin:4px 0 12px;max-width:75ch}.wrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:7px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:12px;color:var(--text2);font-weight:600}.l{text-align:left}tr:last-child td{border-bottom:0}
+#teams tbody tr{cursor:pointer}#teams tbody tr:hover,#teams tr.on{background:var(--soft)}
+button.t{all:unset;cursor:pointer;font-weight:600}button.t:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.bar{position:relative;width:170px;height:12px}.bar i{position:absolute;top:0;height:12px;border-radius:2px}.bar:after{content:"";position:absolute;left:50%;top:-3px;height:18px;width:1px;background:var(--text2)}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}select,input{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--text)}
+#side{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}#side div{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+#side h3{font-size:12px;color:var(--text2);margin:0 0 6px}#side span{display:flex;justify-content:space-between;gap:8px}#side b{font-weight:500}#side em{font-style:normal;color:var(--text2)}
+</style></head><body><main>
+<h1>AFL 2026 player and team rankings</h1>
+<p>Players are ranked on their 2026 season against others in their position. Clubs are ranked on the best 23 they can pick from their list today, after the trades, drafts and delistings, assuming everyone is fit.</p>
+<h2>Clubs</h2><p>Rating is points per game better or worse than an average club's best 23. Select a club to see its side.</p>
+<div class="wrap"><table id="teams"><thead><tr><th>#</th><th class="l">Club</th><th>Rating</th><th class="l"></th><th>Def</th><th>Mid</th><th>Ruck</th><th>Fwd</th><th>Bench</th><th title="Same method using who played for the club in 2026">2026 side #</th><th>2026 ladder</th></tr></thead><tbody></tbody></table></div>
+<h2 id="sh"></h2><p>Number shown is value: points per game above a replacement player in that position. * means no 2026 games, estimated from 2025.</p><div id="side"></div>
+<h2>Players</h2><p>Position rank covers everyone who played in 2026. Those who didn't are listed below them, estimated from 2025 where possible.</p>
+<div class="controls"><select id="pos" aria-label="Position"></select><select id="club" aria-label="Club"></select><input id="q" placeholder="Search player" aria-label="Search player"></div>
+<div class="wrap"><table id="players"><thead><tr><th>Pos #</th><th>Overall #</th><th class="l">Player</th><th class="l">Position</th><th class="l">Club</th><th>Games</th><th>Value</th><th>AFL rating</th><th>SuperCoach</th><th>Coaches votes</th></tr></thead><tbody></tbody></table></div><p id="n"></p>
+<h2>How far to trust it</h2><p id="bt"></p>
+</main><script>
+const D=/*DATA*/null,$=s=>document.querySelector(s),f=(x,d=1)=>x==null?"–":x.toFixed(d),sg=x=>(x>0?"+":"")+f(x);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>"&#"+c.charCodeAt(0)+";");
+const mx=Math.max(...D.teams.map(t=>Math.abs(t.rating)));
+$("#teams tbody").innerHTML=D.teams.map(t=>{const w=Math.abs(t.rating)/mx*50;return `<tr data-t="${esc(t.team)}"><td>${t.rank}</td><td class="l"><button class="t">${esc(t.team)}</button></td><td>${sg(t.rating)}</td><td class="l"><div class="bar"><i style="width:${w}%;${t.rating>0?"left:50%;background:var(--accent)":"right:50%;background:var(--neg)"}"></i></div></td><td>${sg(t.DEF)}</td><td>${sg(t.MID)}</td><td>${sg(t.RUCK)}</td><td>${sg(t.FWD)}</td><td>${sg(t.BENCH)}</td><td>${t.rank_2026_side}</td><td>${t.ladder_2026}</td></tr>`}).join("");
+function side(t){document.querySelectorAll("#teams tbody tr").forEach(r=>r.classList.toggle("on",r.dataset.t===t));$("#sh").textContent=t+" best 23";
+$("#side").innerHTML=["Key Defender","Gen. Defender","Midfielder","Ruck","Gen. Forward","Key Forward","Interchange"].map(s=>`<div><h3>${s}</h3>`+D.players.filter(p=>p.team===t&&p.best23===s).sort((a,b)=>b.value-a.value).map(p=>`<span><b>${esc(p.name)}${p.status==="estimate"?"*":""}</b><em>${f(p.value)}</em></span>`).join("")+"</div>").join("")}
+$("#teams tbody").onclick=e=>{const r=e.target.closest("tr");if(r)side(r.dataset.t)};side(D.teams[0].team);
+$("#pos").innerHTML="<option value=''>All positions</option>"+D.positions.map(p=>`<option>${p}</option>`).join("");
+$("#club").innerHTML="<option value=''>All clubs</option>"+D.teams.map(t=>t.team).sort().map(p=>`<option>${esc(p)}</option>`).join("");
+function draw(){const a=$("#pos").value,c=$("#club").value,q=$("#q").value.toLowerCase();const r=D.players.filter(p=>(!a||p.position===a)&&(!c||p.team===c)&&p.name.toLowerCase().includes(q));
+$("#players tbody").innerHTML=r.map(p=>`<tr><td>${p.position_rank??"–"}</td><td>${p.overall_rank??"–"}</td><td class="l">${esc(p.name)}${p.status==="estimate"?"*":""}</td><td class="l">${p.position}</td><td class="l">${esc(p.team)}${p.club_2026&&p.club_2026!==p.team?` <small>(from ${esc(p.club_2026)})</small>`:""}</td><td>${p.games}</td><td>${f(p.value)}</td><td>${f(p.afl_rating)}</td><td>${f(p.supercoach,0)}</td><td>${f(p.coaches_votes,0)}</td></tr>`).join("");$("#n").textContent=r.length+" players"}
+["pos","club","q"].forEach(i=>$("#"+i).oninput=draw);draw();
+const b=D.backtest;$("#bt").textContent=`Tested on ${b.forecast.team_seasons} club seasons (2023–2026): rating players on one year only and predicting the next, the club rankings missed the final ladder order by margin by ${b.forecast.mean_rank_error} places on average (correlation ${b.forecast.correlation}). Simply reusing last year's margins missed by ${b.baseline_last_years_margin.mean_rank_error} places (${b.baseline_last_years_margin.correlation}). Clubs within a few points of each other are effectively level.`;
+</script></body></html>
